@@ -1,0 +1,984 @@
+=== 2026-12-02T10:24:29Z bench-vps
+top - 10:24:29 up 35 min,  1 user,  load average: 16.16, 11.87, 6.70
+Tasks: 127 total,   1 running, 126 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  4.8 sy,  0.0 ni, 95.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3819.9 total,   2793.5 free,    864.8 used,    388.9 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2955.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.46 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_kthread
+     14 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_rude_kthread
+     15 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_trace_kthread
+     16 root      20   0       0      0      0 S   0.0   0.0   0:00.17 ksoftirqd/0
+Total: 152
+TCP:   12 (estab 3, closed 2, orphaned 0, timewait 2)
+
+=== 2026-12-02T10:24:59Z bench-vps
+top - 10:25:00 up 35 min,  1 user,  load average: 9.87, 10.76, 6.50
+Tasks: 127 total,   1 running, 126 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  8.7 us,  4.3 sy,  0.0 ni, 87.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3819.9 total,   2789.7 free,    868.6 used,    389.0 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2951.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  236816  24092  16668 S   9.1   0.6   0:01.45 chirper-laravel
+   4245 root      20   0   11936   5680   3556 R   9.1   0.1   0:00.02 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.46 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_kthread
+     14 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_rude_kthread
+Total: 373
+TCP:   227 (estab 218, closed 2, orphaned 0, timewait 2)
+
+=== 2026-12-02T10:25:30Z bench-vps
+top - 10:25:30 up 36 min,  1 user,  load average: 6.11, 9.76, 6.30
+Tasks: 128 total,   1 running, 127 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 17.4 us,  8.7 sy,  0.0 ni, 73.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3819.9 total,   2785.3 free,    872.9 used,    389.1 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2947.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  236816  24240  16668 S  27.3   0.6   0:06.01 chirper-laravel
+    899 mysql     20   0 1876204 521848  41064 S  18.2  13.3  11:00.47 mysqld
+   4289 root      20   0   11936   5676   3556 R  18.2   0.1   0:00.03 top
+   4147 www-data  20   0   19664  11996   3804 S   9.1   0.3   0:00.66 nginx
+   4148 www-data  20   0   19664  11992   3804 S   9.1   0.3   0:00.67 nginx
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.46 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+Total: 377
+TCP:   228 (estab 219, closed 2, orphaned 0, timewait 2)
+
+=== 2026-12-02T10:26:00Z bench-vps
+top - 10:26:00 up 36 min,  1 user,  load average: 3.70, 8.82, 6.10
+Tasks: 126 total,   1 running, 125 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 17.4 us, 13.0 sy,  0.0 ni, 69.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3819.9 total,   2791.0 free,    867.1 used,    389.2 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2952.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  236816  24292  16668 S  36.4   0.6   0:13.52 chirper-laravel
+    899 mysql     20   0 1876204 521848  41064 S  27.3  13.3  11:05.14 mysqld
+   4326 root      20   0   11936   5684   3552 R  18.2   0.1   0:00.03 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.46 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_kthread
+Total: 374
+TCP:   225 (estab 217, closed 1, orphaned 0, timewait 1)
+
+=== 2026-12-02T10:26:30Z bench-vps
+top - 10:26:30 up 37 min,  1 user,  load average: 2.59, 8.06, 5.93
+Tasks: 126 total,   2 running, 124 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 31.8 us,  9.1 sy,  0.0 ni, 59.1 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3819.9 total,   2788.8 free,    869.3 used,    389.2 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2950.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+    899 mysql     20   0 1876204 521868  41064 S  25.0  13.3  11:11.72 mysqld
+   4137 bench     20   0  236816  24404  16668 S  25.0   0.6   0:24.41 chirper-laravel
+   4147 www-data  20   0   19664  11996   3804 R   8.3   0.3   0:02.62 nginx
+   4363 root      20   0   11936   5684   3556 R   8.3   0.1   0:00.02 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.46 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 378
+TCP:   235 (estab 219, closed 9, orphaned 0, timewait 9)
+
+=== 2026-12-02T10:27:00Z bench-vps
+top - 10:27:01 up 37 min,  1 user,  load average: 2.29, 7.48, 5.80
+Tasks: 126 total,   1 running, 125 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 37.5 us, 12.5 sy,  0.0 ni, 45.8 id,  0.0 wa,  0.0 hi,  4.2 si,  0.0 st 
+MiB Mem :   3819.9 total,   2789.4 free,    868.6 used,    389.3 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2951.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  236816  24584  16668 S  50.0   0.6   0:37.83 chirper-laravel
+    899 mysql     20   0 1876204 521916  41064 S  16.7  13.3  11:19.70 mysqld
+   4148 www-data  20   0   19664  12004   3804 S   8.3   0.3   0:04.07 nginx
+   4400 root      20   0   11936   5668   3540 R   8.3   0.1   0:00.02 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.46 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 388
+TCP:   247 (estab 227, closed 13, orphaned 0, timewait 13)
+
+=== 2026-12-02T10:27:31Z bench-vps
+top - 10:27:31 up 38 min,  1 user,  load average: 1.85, 6.86, 5.65
+Tasks: 127 total,   1 running, 126 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 41.7 us, 12.5 sy,  0.0 ni, 41.7 id,  0.0 wa,  0.0 hi,  4.2 si,  0.0 st 
+MiB Mem :   3819.9 total,   2785.4 free,    872.6 used,    389.3 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2947.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  236816  24772  16668 S  54.5   0.6   0:53.81 chirper-laravel
+    899 mysql     20   0 1876204 522032  41064 S  27.3  13.3  11:29.22 mysqld
+   4147 www-data  20   0   19664  12032   3804 S   9.1   0.3   0:05.68 nginx
+   4438 root      20   0   11936   5684   3556 R   9.1   0.1   0:00.02 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.46 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 392
+TCP:   247 (estab 227, closed 13, orphaned 0, timewait 13)
+
+=== 2026-12-02T10:28:01Z bench-vps
+top - 10:28:01 up 38 min,  1 user,  load average: 1.75, 6.35, 5.51
+Tasks: 127 total,   1 running, 126 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 40.9 us, 18.2 sy,  0.0 ni, 36.4 id,  0.0 wa,  0.0 hi,  4.5 si,  0.0 st 
+MiB Mem :   3819.9 total,   2783.2 free,    874.7 used,    389.4 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2945.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  236816  25132  16668 S  50.0   0.6   1:12.13 chirper-laravel
+    899 mysql     20   0 1876344 522300  41064 S  25.0  13.4  11:39.96 mysqld
+   4148 www-data  20   0   19664  12036   3804 S   8.3   0.3   0:07.62 nginx
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.46 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_kthread
+Total: 408
+TCP:   258 (estab 235, closed 16, orphaned 0, timewait 16)
+
+=== 2026-12-02T10:28:31Z bench-vps
+top - 10:28:31 up 39 min,  1 user,  load average: 1.95, 5.96, 5.41
+Tasks: 127 total,   2 running, 125 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 45.8 us, 16.7 sy,  0.0 ni, 33.3 id,  0.0 wa,  0.0 hi,  4.2 si,  0.0 st 
+MiB Mem :   3819.9 total,   2780.3 free,    877.6 used,    389.4 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2942.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  236816  25212  16668 S  63.6   0.6   1:31.96 chirper-laravel
+    899 mysql     20   0 1876344 522300  41064 S  27.3  13.4  11:51.61 mysqld
+   4193 root      20   0    7344   3968   3672 S   9.1   0.1   0:00.69 bash
+   4512 root      20   0   11936   5684   3556 R   9.1   0.1   0:00.02 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.46 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 406
+TCP:   260 (estab 233, closed 20, orphaned 0, timewait 20)
+
+=== 2026-12-02T10:29:01Z bench-vps
+top - 10:29:02 up 39 min,  1 user,  load average: 2.03, 5.54, 5.29
+Tasks: 127 total,   1 running, 126 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 56.5 us,  8.7 sy,  0.0 ni, 30.4 id,  0.0 wa,  0.0 hi,  4.3 si,  0.0 st 
+MiB Mem :   3819.9 total,   2769.7 free,    888.1 used,    389.5 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2931.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  236816  26112  16668 S  58.3   0.7   1:52.97 chirper-laravel
+    899 mysql     20   0 1876344 523212  41064 S  33.3  13.4  12:04.04 mysqld
+   4551 root      20   0   11936   5680   3552 R  16.7   0.1   0:00.02 top
+   4147 www-data  20   0   19764  12080   3804 S   8.3   0.3   0:11.88 nginx
+   4193 root      20   0    7344   3968   3672 S   8.3   0.1   0:00.77 bash
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.46 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+Total: 430
+TCP:   270 (estab 243, closed 20, orphaned 0, timewait 20)
+
+=== 2026-12-02T10:29:32Z bench-vps
+top - 10:29:32 up 40 min,  1 user,  load average: 2.26, 5.26, 5.20
+Tasks: 124 total,   1 running, 123 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 59.1 us, 13.6 sy,  0.0 ni, 27.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3819.9 total,   2770.2 free,    887.5 used,    389.6 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2932.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  236816  26112  16668 S  72.7   0.7   2:15.39 chirper-laravel
+    899 mysql     20   0 1876344 523212  41064 S  54.5  13.4  12:17.13 mysqld
+   4147 www-data  20   0   19764  12080   3804 S  18.2   0.3   0:14.24 nginx
+   4148 www-data  20   0   19744  12048   3804 S   9.1   0.3   0:14.23 nginx
+   4588 root      20   0   11936   5672   3540 R   9.1   0.1   0:00.01 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.46 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+Total: 424
+TCP:   269 (estab 237, closed 25, orphaned 0, timewait 25)
+
+=== 2026-12-02T10:30:02Z bench-vps
+top - 10:30:02 up 40 min,  1 user,  load average: 2.38, 5.01, 5.12
+Tasks: 124 total,   1 running, 123 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 60.9 us, 17.4 sy,  0.0 ni, 21.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3819.9 total,   2769.2 free,    888.5 used,    389.6 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2931.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  236816  26112  16668 S  75.0   0.7   2:38.88 chirper-laravel
+    899 mysql     20   0 1876344 523232  41064 S  41.7  13.4  12:30.84 mysqld
+   4147 www-data  20   0   19764  12084   3804 S  16.7   0.3   0:16.69 nginx
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.46 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_kthread
+Total: 428
+TCP:   283 (estab 241, closed 35, orphaned 0, timewait 35)
+
+=== 2026-12-02T10:30:32Z bench-vps
+top - 10:30:32 up 41 min,  1 user,  load average: 1.91, 4.64, 4.99
+Tasks: 124 total,   1 running, 123 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 65.2 us, 13.0 sy,  0.0 ni, 17.4 id,  0.0 wa,  0.0 hi,  4.3 si,  0.0 st 
+MiB Mem :   3819.9 total,   2769.0 free,    888.7 used,    389.7 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2931.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  236816  26172  16668 S 100.0   0.7   3:04.13 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  60.0  13.4  12:45.22 mysqld
+   4147 www-data  20   0   19764  12084   3804 S  10.0   0.3   0:19.23 nginx
+   4148 www-data  20   0   19744  12072   3804 S  10.0   0.3   0:19.20 nginx
+   4663 root      20   0   11936   5684   3556 R  10.0   0.1   0:00.01 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.47 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+Total: 420
+TCP:   274 (estab 233, closed 34, orphaned 0, timewait 34)
+
+=== 2026-12-02T10:31:02Z bench-vps
+top - 10:31:03 up 41 min,  1 user,  load average: 2.16, 4.44, 4.91
+Tasks: 124 total,   1 running, 123 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 65.4 us, 19.2 sy,  0.0 ni, 11.5 id,  0.0 wa,  0.0 hi,  3.8 si,  0.0 st 
+MiB Mem :   3819.9 total,   2769.0 free,    888.6 used,    389.7 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2931.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  236816  26252  16668 S  84.6   0.7   3:31.17 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  46.2  13.4  13:00.28 mysqld
+   4148 www-data  20   0   19744  12072   3804 S  15.4   0.3   0:21.86 nginx
+   4147 www-data  20   0   19736  12076   3804 S   7.7   0.3   0:21.90 nginx
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.47 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 438
+TCP:   290 (estab 251, closed 32, orphaned 0, timewait 32)
+
+=== 2026-12-02T10:31:33Z bench-vps
+top - 10:31:33 up 42 min,  1 user,  load average: 2.32, 4.25, 4.83
+Tasks: 124 total,   1 running, 123 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 66.7 us, 16.7 sy,  0.0 ni, 16.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3819.9 total,   2771.4 free,    886.0 used,    389.9 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2933.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  236816  26812  16668 S 100.0   0.7   3:59.34 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  50.0  13.4  13:15.92 mysqld
+   4148 www-data  20   0   19800  12112   3804 S   8.3   0.3   0:24.60 nginx
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.47 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_kthread
+Total: 452
+TCP:   306 (estab 265, closed 34, orphaned 0, timewait 34)
+
+=== 2026-12-02T10:32:03Z bench-vps
+top - 10:32:03 up 42 min,  1 user,  load average: 2.43, 4.10, 4.76
+Tasks: 124 total,   1 running, 123 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 60.9 us, 17.4 sy,  0.0 ni, 17.4 id,  0.0 wa,  0.0 hi,  4.3 si,  0.0 st 
+MiB Mem :   3819.9 total,   2768.0 free,    889.4 used,    390.0 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2930.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  236948  27052  16668 S  90.9   0.7   4:27.97 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  36.4  13.4  13:31.95 mysqld
+   4148 www-data  20   0   19760  12048   3804 S  18.2   0.3   0:27.38 nginx
+    779 root      20   0   80720   4176   3904 S   9.1   0.1   0:01.76 qemu-ga
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.47 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 448
+TCP:   309 (estab 261, closed 41, orphaned 0, timewait 41)
+
+=== 2026-12-02T10:32:33Z bench-vps
+top - 10:32:34 up 43 min,  1 user,  load average: 2.28, 3.91, 4.68
+Tasks: 123 total,   1 running, 122 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 65.4 us, 23.1 sy,  0.0 ni,  7.7 id,  0.0 wa,  0.0 hi,  3.8 si,  0.0 st 
+MiB Mem :   3819.9 total,   2772.3 free,    885.0 used,    390.1 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2934.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  236948  29072  16668 S  84.6   0.7   4:56.71 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  46.2  13.4  13:48.49 mysqld
+   4147 www-data  20   0   19800  12180   3804 S   7.7   0.3   0:30.45 nginx
+   4148 www-data  20   0   19864  12112   3804 S   7.7   0.3   0:30.23 nginx
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.47 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 500
+TCP:   361 (estab 313, closed 41, orphaned 0, timewait 41)
+
+=== 2026-12-02T10:33:04Z bench-vps
+top - 10:33:04 up 43 min,  1 user,  load average: 3.14, 3.96, 4.67
+Tasks: 123 total,   1 running, 122 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 72.0 us, 12.0 sy,  0.0 ni, 16.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3819.9 total,   2767.4 free,    889.8 used,    390.1 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2930.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  236948  28852  16668 S 108.3   0.7   5:26.66 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  50.0  13.4  14:05.54 mysqld
+   4147 www-data  20   0   19800  12180   3804 S   8.3   0.3   0:33.36 nginx
+   4148 www-data  20   0   19788  12160   3804 S   8.3   0.3   0:33.35 nginx
+   4850 root      20   0   11936   5680   3552 R   8.3   0.1   0:00.01 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.47 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+Total: 474
+TCP:   531 (estab 287, closed 237, orphaned 0, timewait 237)
+
+=== 2026-12-02T10:33:34Z bench-vps
+top - 10:33:34 up 44 min,  1 user,  load average: 3.56, 4.00, 4.66
+Tasks: 123 total,   1 running, 122 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 78.3 us, 13.0 sy,  0.0 ni,  4.3 id,  0.0 wa,  0.0 hi,  4.3 si,  0.0 st 
+MiB Mem :   3819.9 total,   2757.4 free,    899.7 used,    390.3 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2920.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  237080  36044  16668 S 100.0   0.9   5:57.16 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  41.7  13.4  14:22.90 mysqld
+   4148 www-data  20   0   19916  12204   3804 S   8.3   0.3   0:36.48 nginx
+   4887 root      20   0   11936   5672   3544 R   8.3   0.1   0:00.01 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.47 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 638
+TCP:   702 (estab 451, closed 244, orphaned 0, timewait 244)
+
+=== 2026-12-02T10:34:04Z bench-vps
+top - 10:34:04 up 44 min,  1 user,  load average: 3.67, 3.98, 4.63
+Tasks: 123 total,   2 running, 121 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 78.6 us, 17.9 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  3.6 si,  0.0 st 
+MiB Mem :   3819.9 total,   2777.1 free,    880.0 used,    390.3 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2939.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  237080  36044  16668 S 107.7   0.9   6:28.87 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  53.8  13.4  14:40.61 mysqld
+   4148 www-data  20   0   20168  12452   3804 R  15.4   0.3   0:39.72 nginx
+   4147 www-data  20   0   20228  12500   3804 S   7.7   0.3   0:39.07 nginx
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.47 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 608
+TCP:   470 (estab 421, closed 42, orphaned 0, timewait 42)
+
+=== 2026-12-02T10:34:34Z bench-vps
+top - 10:34:35 up 45 min,  0 user,  load average: 3.49, 3.91, 4.59
+Tasks: 123 total,   2 running, 121 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 75.9 us, 17.2 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  6.9 si,  0.0 st 
+MiB Mem :   3819.9 total,   2645.4 free,   1010.1 used,    393.4 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2809.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  238928 135028  16668 S 100.0   3.5   7:04.75 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  38.5  13.4  14:57.74 mysqld
+   4148 www-data  20   0   25444  17696   3804 S  15.4   0.5   0:42.93 nginx
+   4147 www-data  20   0   25244  17596   3804 R   7.7   0.4   0:42.08 nginx
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.47 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 3739
+TCP:   3581 (estab 3557, closed 19, orphaned 0, timewait 19)
+
+=== 2026-12-02T10:35:05Z bench-vps
+top - 10:35:05 up 45 min,  0 user,  load average: 3.38, 3.84, 4.54
+Tasks: 123 total,   1 running, 122 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 72.0 us, 20.0 sy,  0.0 ni,  4.0 id,  0.0 wa,  0.0 hi,  4.0 si,  0.0 st 
+MiB Mem :   3819.9 total,   2610.3 free,   1044.6 used,    394.4 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2775.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 178020  16668 S 116.7   4.6   7:41.14 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  50.0  13.4  15:14.14 mysqld
+   4147 www-data  20   0   26824  19148   3804 S   8.3   0.5   0:45.08 nginx
+   4148 www-data  20   0   26900  19220   3804 S   8.3   0.5   0:45.95 nginx
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.51 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 4645
+TCP:   4494 (estab 4481, closed 6, orphaned 0, timewait 6)
+
+=== 2026-12-02T10:35:35Z bench-vps
+top - 10:35:35 up 46 min,  0 user,  load average: 3.56, 3.84, 4.52
+Tasks: 123 total,   2 running, 121 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 79.2 us, 16.7 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  4.2 si,  0.0 st 
+MiB Mem :   3819.9 total,   2612.3 free,   1042.7 used,    394.5 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2777.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 178248  16668 S 127.3   4.6   8:17.67 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  54.5  13.4  15:30.64 mysqld
+   4147 www-data  20   0   26824  19148   3804 R  18.2   0.5   0:48.03 nginx
+   4148 www-data  20   0   26836  19148   3804 S  18.2   0.5   0:48.90 nginx
+   5051 root      20   0   11936   5688   3556 R   9.1   0.1   0:00.01 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.51 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+Total: 4641
+TCP:   4488 (estab 4477, closed 4, orphaned 0, timewait 4)
+
+=== 2026-12-02T10:36:05Z bench-vps
+top - 10:36:05 up 46 min,  0 user,  load average: 3.25, 3.74, 4.46
+Tasks: 123 total,   1 running, 122 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 77.3 us, 18.2 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  4.5 si,  0.0 st 
+MiB Mem :   3819.9 total,   2608.8 free,   1046.1 used,    394.5 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2773.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 181152  16668 S 118.2   4.6   8:54.08 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  54.5  13.4  15:47.15 mysqld
+   4148 www-data  20   0   26836  19188   3804 S  18.2   0.5   0:51.89 nginx
+   4147 www-data  20   0   26808  19128   3804 S   9.1   0.5   0:50.99 nginx
+   5088 root      20   0   11936   5688   3556 R   9.1   0.1   0:00.01 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.51 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+Total: 4633
+TCP:   4482 (estab 4469, closed 6, orphaned 0, timewait 6)
+
+=== 2026-12-02T10:36:36Z bench-vps
+top - 10:36:36 up 47 min,  0 user,  load average: 3.65, 3.77, 4.45
+Tasks: 123 total,   1 running, 122 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 75.0 us, 16.7 sy,  0.0 ni,  4.2 id,  0.0 wa,  0.0 hi,  4.2 si,  0.0 st 
+MiB Mem :   3819.9 total,   2604.1 free,   1050.7 used,    394.6 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2769.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 182584  16668 S 118.2   4.7   9:30.67 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  63.6  13.4  16:03.42 mysqld
+   4147 www-data  20   0   26808  19184   3804 S   9.1   0.5   0:53.94 nginx
+   4148 www-data  20   0   26944  19252   3804 S   9.1   0.5   0:54.86 nginx
+   5128 root      20   0   11936   5684   3556 R   9.1   0.1   0:00.01 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.51 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+Total: 4664
+TCP:   4514 (estab 4500, closed 7, orphaned 0, timewait 7)
+
+=== 2026-12-02T10:37:06Z bench-vps
+top - 10:37:06 up 47 min,  0 user,  load average: 3.80, 3.79, 4.44
+Tasks: 123 total,   1 running, 122 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 69.6 us, 17.4 sy,  0.0 ni,  8.7 id,  0.0 wa,  0.0 hi,  4.3 si,  0.0 st 
+MiB Mem :   3819.9 total,   2605.1 free,   1049.6 used,    394.7 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2770.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 185912  16668 S 127.3   4.8  10:07.13 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  54.5  13.4  16:19.78 mysqld
+   4147 www-data  20   0   26808  19184   3804 S   9.1   0.5   0:56.94 nginx
+   4148 www-data  20   0   26944  19252   3804 S   9.1   0.5   0:57.86 nginx
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.51 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 4664
+TCP:   4512 (estab 4500, closed 5, orphaned 0, timewait 5)
+
+=== 2026-12-02T10:37:36Z bench-vps
+top - 10:37:36 up 48 min,  0 user,  load average: 3.82, 3.80, 4.42
+Tasks: 123 total,   1 running, 122 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 77.3 us, 13.6 sy,  0.0 ni,  4.5 id,  0.0 wa,  0.0 hi,  4.5 si,  0.0 st 
+MiB Mem :   3819.9 total,   2604.3 free,   1050.4 used,    394.7 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2769.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 185604  16668 S 108.3   4.7  10:43.68 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  50.0  13.4  16:36.15 mysqld
+   4147 www-data  20   0   26808  19184   3804 S  16.7   0.5   0:59.88 nginx
+   4148 www-data  20   0   26944  19252   3804 S   8.3   0.5   1:00.82 nginx
+   5202 root      20   0   11936   5684   3556 R   8.3   0.1   0:00.01 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.51 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+Total: 4664
+TCP:   4511 (estab 4500, closed 4, orphaned 0, timewait 4)
+
+=== 2026-12-02T10:38:06Z bench-vps
+top - 10:38:06 up 48 min,  0 user,  load average: 3.82, 3.80, 4.40
+Tasks: 123 total,   1 running, 122 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 73.9 us, 13.0 sy,  0.0 ni,  4.3 id,  0.0 wa,  0.0 hi,  8.7 si,  0.0 st 
+MiB Mem :   3819.9 total,   2600.5 free,   1054.1 used,    394.7 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2765.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 186480  16668 S 118.2   4.8  11:20.22 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  54.5  13.4  16:52.46 mysqld
+   4148 www-data  20   0   26944  19252   3804 S  18.2   0.5   1:03.82 nginx
+   5239 root      20   0   11936   5684   3556 R   9.1   0.1   0:00.01 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.51 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 4664
+TCP:   4512 (estab 4500, closed 5, orphaned 0, timewait 5)
+
+=== 2026-12-02T10:38:37Z bench-vps
+top - 10:38:37 up 49 min,  0 user,  load average: 3.93, 3.84, 4.39
+Tasks: 123 total,   1 running, 122 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 82.6 us, 13.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  4.3 si,  0.0 st 
+MiB Mem :   3819.9 total,   2606.6 free,   1048.0 used,    394.8 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2771.8 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 186092  16668 S 118.2   4.8  11:56.70 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  54.5  13.4  17:08.98 mysqld
+   4148 www-data  20   0   26944  19252   3804 S  18.2   0.5   1:06.82 nginx
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.51 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_kthread
+Total: 4664
+TCP:   4511 (estab 4500, closed 4, orphaned 0, timewait 4)
+
+=== 2026-12-02T10:39:07Z bench-vps
+top - 10:39:07 up 49 min,  0 user,  load average: 3.75, 3.80, 4.36
+Tasks: 123 total,   2 running, 121 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 75.0 us, 16.7 sy,  0.0 ni,  4.2 id,  0.0 wa,  0.0 hi,  4.2 si,  0.0 st 
+MiB Mem :   3819.9 total,   2600.9 free,   1053.6 used,    394.9 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2766.2 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 184404  16668 S 108.3   4.7  12:33.03 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  41.7  13.4  17:25.34 mysqld
+   4148 www-data  20   0   26944  19252   3804 R   8.3   0.5   1:09.77 nginx
+   5359 root      20   0   11936   5680   3556 R   8.3   0.1   0:00.01 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.53 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 4664
+TCP:   4510 (estab 4500, closed 3, orphaned 0, timewait 3)
+
+=== 2026-12-02T10:39:37Z bench-vps
+top - 10:39:37 up 50 min,  0 user,  load average: 4.23, 3.91, 4.37
+Tasks: 122 total,   2 running, 120 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 80.0 us, 12.0 sy,  0.0 ni,  4.0 id,  0.0 wa,  0.0 hi,  4.0 si,  0.0 st 
+MiB Mem :   3819.9 total,   2604.1 free,   1050.4 used,    394.9 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2769.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 188056  16668 S 109.1   4.8  13:09.48 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  54.5  13.4  17:41.83 mysqld
+   4147 www-data  20   0   26808  19188   3804 R  18.2   0.5   1:11.82 nginx
+   4148 www-data  20   0   26944  19256   3804 S  18.2   0.5   1:12.79 nginx
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.53 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 4664
+TCP:   4508 (estab 4500, closed 1, orphaned 0, timewait 1)
+
+=== 2026-12-02T10:40:07Z bench-vps
+top - 10:40:08 up 50 min,  0 user,  load average: 3.58, 3.79, 4.32
+Tasks: 121 total,   2 running, 119 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 86.4 us, 13.6 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3819.9 total,   2602.3 free,   1052.2 used,    395.0 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2767.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 189504  16668 S 136.4   4.8  13:45.93 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  54.5  13.4  17:58.34 mysqld
+   4147 www-data  20   0   26808  19188   3804 R   9.1   0.5   1:14.85 nginx
+   4148 www-data  20   0   26944  19256   3804 S   9.1   0.5   1:15.83 nginx
+   5433 root      20   0   11936   5668   3540 R   9.1   0.1   0:00.01 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.53 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+Total: 4664
+TCP:   4507 (estab 4500, closed 0, orphaned 0, timewait 0)
+
+=== 2026-12-02T10:40:38Z bench-vps
+top - 10:40:38 up 51 min,  0 user,  load average: 4.00, 3.87, 4.33
+Tasks: 119 total,   2 running, 117 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 82.6 us, 13.0 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  4.3 si,  0.0 st 
+MiB Mem :   3819.9 total,   2600.1 free,   1054.3 used,    395.0 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2765.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 187400  16668 S 108.3   4.8  14:22.47 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  50.0  13.4  18:14.64 mysqld
+   4147 www-data  20   0   26808  19188   3804 R   8.3   0.5   1:17.83 nginx
+   4148 www-data  20   0   26944  19256   3804 S   8.3   0.5   1:18.83 nginx
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.53 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 4664
+TCP:   4507 (estab 4500, closed 0, orphaned 0, timewait 0)
+
+=== 2026-12-02T10:41:08Z bench-vps
+top - 10:41:08 up 51 min,  0 user,  load average: 3.84, 3.84, 4.30
+Tasks: 119 total,   3 running, 116 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 81.8 us, 13.6 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  4.5 si,  0.0 st 
+MiB Mem :   3819.9 total,   2602.6 free,   1051.7 used,    395.1 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2768.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 190252  16668 S 118.2   4.9  14:58.99 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  45.5  13.4  18:31.04 mysqld
+   4147 www-data  20   0   26808  19188   3804 R   9.1   0.5   1:20.82 nginx
+   4148 www-data  20   0   26944  19256   3804 R   9.1   0.5   1:21.84 nginx
+   5507 root      20   0   11936   5672   3540 R   9.1   0.1   0:00.01 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.53 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+Total: 4664
+TCP:   4508 (estab 4500, closed 1, orphaned 0, timewait 1)
+
+=== 2026-12-02T10:41:38Z bench-vps
+top - 10:41:38 up 52 min,  0 user,  load average: 3.58, 3.79, 4.27
+Tasks: 121 total,   1 running, 120 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 73.9 us, 17.4 sy,  0.0 ni,  4.3 id,  0.0 wa,  0.0 hi,  4.3 si,  0.0 st 
+MiB Mem :   3819.9 total,   2601.3 free,   1052.9 used,    395.1 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2766.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 189816  16668 S 118.2   4.9  15:35.55 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  54.5  13.4  18:47.29 mysqld
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.53 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_kthread
+     14 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_rude_kthread
+Total: 4664
+TCP:   4509 (estab 4500, closed 2, orphaned 0, timewait 2)
+
+=== 2026-12-02T10:42:08Z bench-vps
+top - 10:42:09 up 52 min,  0 user,  load average: 3.46, 3.74, 4.24
+Tasks: 121 total,   1 running, 120 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 73.9 us, 17.4 sy,  0.0 ni,  4.3 id,  0.0 wa,  0.0 hi,  4.3 si,  0.0 st 
+MiB Mem :   3819.9 total,   2601.9 free,   1052.3 used,    395.2 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2767.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 186592  16668 S 100.0   4.8  16:12.00 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  54.5  13.4  19:03.83 mysqld
+   4147 www-data  20   0   26808  19188   3804 S   9.1   0.5   1:26.76 nginx
+   5586 root      20   0   11936   5672   3544 R   9.1   0.1   0:00.01 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.53 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 4664
+TCP:   4508 (estab 4500, closed 1, orphaned 0, timewait 1)
+
+=== 2026-12-02T10:42:39Z bench-vps
+top - 10:42:39 up 53 min,  0 user,  load average: 3.89, 3.83, 4.25
+Tasks: 121 total,   2 running, 119 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 81.8 us, 13.6 sy,  0.0 ni,  0.0 id,  0.0 wa,  0.0 hi,  4.5 si,  0.0 st 
+MiB Mem :   3819.9 total,   2605.1 free,   1049.1 used,    395.2 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2770.7 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 186556  16668 S 118.2   4.8  16:48.39 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  54.5  13.4  19:20.34 mysqld
+   4147 www-data  20   0   26808  19188   3804 S  18.2   0.5   1:29.75 nginx
+   4148 www-data  20   0   26944  19256   3804 R  18.2   0.5   1:30.78 nginx
+   5623 root      20   0   11936   5684   3556 R   9.1   0.1   0:00.01 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.53 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+Total: 4664
+TCP:   4513 (estab 4500, closed 6, orphaned 0, timewait 6)
+
+=== 2026-12-02T10:43:09Z bench-vps
+top - 10:43:09 up 53 min,  0 user,  load average: 4.10, 3.89, 4.26
+Tasks: 121 total,   2 running, 119 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 76.0 us, 16.0 sy,  0.0 ni,  4.0 id,  0.0 wa,  0.0 hi,  4.0 si,  0.0 st 
+MiB Mem :   3819.9 total,   2605.8 free,   1048.3 used,    395.3 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2771.5 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 185156  16668 S 108.3   4.7  17:24.86 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  50.0  13.4  19:36.83 mysqld
+   4147 www-data  20   0   26808  19188   3804 S  16.7   0.5   1:32.72 nginx
+   4148 www-data  20   0   26944  19256   3804 R   8.3   0.5   1:33.76 nginx
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.53 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 4664
+TCP:   4515 (estab 4500, closed 8, orphaned 0, timewait 8)
+
+=== 2026-12-02T10:43:39Z bench-vps
+top - 10:43:39 up 54 min,  0 user,  load average: 3.80, 3.84, 4.23
+Tasks: 121 total,   1 running, 120 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 78.3 us, 13.0 sy,  0.0 ni,  4.3 id,  0.0 wa,  0.0 hi,  4.3 si,  0.0 st 
+MiB Mem :   3819.9 total,   2606.8 free,   1047.3 used,    395.3 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2772.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 185540  16668 S 118.2   4.7  18:01.32 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  45.5  13.4  19:53.37 mysqld
+   4147 www-data  20   0   26808  19188   3804 S  18.2   0.5   1:35.67 nginx
+   4148 www-data  20   0   26944  19256   3804 S   9.1   0.5   1:36.75 nginx
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.53 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+Total: 4664
+TCP:   4509 (estab 4500, closed 2, orphaned 0, timewait 2)
+
+=== 2026-12-02T10:44:09Z bench-vps
+top - 10:44:10 up 54 min,  0 user,  load average: 3.82, 3.84, 4.22
+Tasks: 121 total,   2 running, 119 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 73.9 us, 17.4 sy,  0.0 ni,  4.3 id,  0.0 wa,  0.0 hi,  4.3 si,  0.0 st 
+MiB Mem :   3819.9 total,   2605.2 free,   1048.9 used,    395.4 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2771.0 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4137 bench     20   0  370528 185064  16668 S 109.1   4.7  18:37.82 chirper-laravel
+    899 mysql     20   0 1876344 523236  41064 S  54.5  13.4  20:09.69 mysqld
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.53 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_kthread
+     14 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_rude_kthread
+Total: 4664
+TCP:   4510 (estab 4500, closed 3, orphaned 0, timewait 3)
+
+=== 2026-12-02T10:44:40Z bench-vps
+top - 10:44:40 up 55 min,  0 user,  load average: 3.31, 3.72, 4.17
+Tasks: 121 total,   1 running, 120 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.3 us,  4.3 sy,  0.0 ni, 91.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   3819.9 total,   2610.1 free,   1043.9 used,    395.2 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   2775.9 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   5776 root      20   0   11936   5664   3536 R  18.2   0.1   0:00.03 top
+      1 root      20   0   22564  13712   9552 S   0.0   0.4   0:06.53 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_g
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_p
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_pe
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_kthread
+     14 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_rude_kthread
+     15 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_trace_kthread
+Total: 1188
+TCP:   2023 (estab 1024, closed 992, orphaned 0, timewait 992)
+

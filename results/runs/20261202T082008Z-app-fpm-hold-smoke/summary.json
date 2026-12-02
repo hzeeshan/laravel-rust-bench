@@ -1,0 +1,121 @@
+{
+  "run": "20261202T082008Z-app-fpm-hold-smoke",
+  "profile": "hold",
+  "settings": {
+    "variant": "fpm",
+    "role": "app",
+    "origin": "http://10.77.1.30",
+    "unit": "php8.5-fpm",
+    "app_cpus": "0",
+    "proxy_cpus": "2",
+    "memory_max": "4G",
+    "octane_workers": 4,
+    "fpm_children": 8,
+    "accept_encoding": "strip",
+    "nginx_workers": "1",
+    "app_affinity": "0",
+    "app_main_threads_at_start": 1,
+    "nproc": 2,
+    "mem_total_kb": 15985072,
+    "kernel_cmdline": "BOOT_IMAGE=/boot/vmlinuz-6.8.0-151-generic root=UUID=1d032df2-72f0-4a5c-b481-3cfcf7feab57 ro consoleblank=0 systemd.show_status=true console=tty1 console=ttyS0",
+    "official_commit": "c506879610e97635bfc5c197125fce49c95023a2",
+    "php": "PHP 8.5.13 (cli) (built: Nov 20 2026 15:01:58) (NTS)",
+    "frankenphp": "FrankenPHP v1.13.6 PHP 8.5.13 Caddy v2.11.9 h1:bhZtcRKQOq0fuLvEgCdPYvUxXyGn9kzjG4lh2332DTE=",
+    "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)"
+  },
+  "start_utc": "2026-12-02T08:20:13.446Z",
+  "end_utc": "2026-12-02T08:20:43.771Z",
+  "k6_exit_code": "0",
+  "app_restarts": "0",
+  "oom_kills": 0,
+  "full_windows": 3,
+  "totals": {
+    "successful_requests": 1498,
+    "http_failures": 0,
+    "http_5xx": 0,
+    "timeouts_1050": 0,
+    "error_codes": {},
+    "status_counts": {
+      "200": 1498
+    },
+    "checks": 2996,
+    "failed_checks": 0,
+    "dropped_iterations": 0
+  },
+  "latency_ms_successful_whole_run": {
+    "p50": 18.786426,
+    "p95": 41.0433387,
+    "p99": 44.86695753,
+    "n": 1498
+  },
+  "steady_best_window": {
+    "window": 1,
+    "offset_s": 10.0,
+    "successful_rps": 50.0,
+    "http_failures": 0,
+    "failed_checks": 0,
+    "dropped_iterations": 0,
+    "latency_ms": {
+      "p50": 18.643358499999998,
+      "p95": 41.05277175,
+      "p99": 44.22217453999999,
+      "n": 500
+    }
+  },
+  "mean_successful_rps": 49.39818662562099,
+  "resources": {
+    "db": {
+      "mysql": {
+        "cpu_pct_of_one_vcpu_peak_1s": 15.1,
+        "cpu_pct_of_one_vcpu_peak_10s": 14.0,
+        "cpu_pct_of_one_vcpu_mean": 13.5,
+        "mem_mib_peak": 482.2,
+        "anon_mib_peak": 434.1,
+        "samples": 31
+      },
+      "_machine": {
+        "cpu_pct_of_all_vcpus_peak_1s": 8.5,
+        "cpu_pct_of_all_vcpus_mean": 7.0,
+        "mem_available_mib_min": 6918.3
+      }
+    },
+    "loadgen": {
+      "k6": {
+        "cpu_pct_of_one_vcpu_peak_1s": 11.8,
+        "cpu_pct_of_one_vcpu_peak_10s": 8.0,
+        "cpu_pct_of_one_vcpu_mean": 7.2,
+        "mem_mib_peak": 102.7,
+        "anon_mib_peak": 100.8,
+        "samples": 29
+      },
+      "_machine": {
+        "cpu_pct_of_all_vcpus_peak_1s": 13.6,
+        "cpu_pct_of_all_vcpus_mean": 4.0,
+        "mem_available_mib_min": 7278.1
+      }
+    },
+    "target": {
+      "app": {
+        "cpu_pct_of_one_vcpu_peak_1s": 55.1,
+        "cpu_pct_of_one_vcpu_peak_10s": 53.5,
+        "cpu_pct_of_one_vcpu_mean": 51.1,
+        "mem_mib_peak": 161.0,
+        "anon_mib_peak": 28.0,
+        "samples": 31
+      },
+      "proxy": {
+        "cpu_pct_of_one_vcpu_peak_1s": 1.0,
+        "cpu_pct_of_one_vcpu_peak_10s": 0.9,
+        "cpu_pct_of_one_vcpu_mean": 0.6,
+        "mem_mib_peak": 9.3,
+        "anon_mib_peak": 8.4,
+        "samples": 31
+      },
+      "_machine": {
+        "cpu_pct_of_all_vcpus_peak_1s": 14.3,
+        "cpu_pct_of_all_vcpus_mean": 13.2,
+        "mem_available_mib_min": 15110.6
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+2026/12/02 12:47:13 [error] 6114#6114: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 10.77.1.40, server: _, request: "GET /up HTTP/1.1", upstream: "http://127.0.0.1:8000/up", host: "10.77.1.40"
+2026/12/02 12:47:15 [error] 6114#6114: *3 connect() failed (111: Connection refused) while connecting to upstream, client: 10.77.1.40, server: _, request: "GET /up HTTP/1.1", upstream: "http://127.0.0.1:8000/up", host: "10.77.1.40"
+2026/12/02 12:47:16 [error] 6114#6114: *5 connect() failed (111: Connection refused) while connecting to upstream, client: 10.77.1.40, server: _, request: "GET /up HTTP/1.1", upstream: "http://127.0.0.1:8000/up", host: "10.77.1.40"

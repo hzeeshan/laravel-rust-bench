@@ -1,0 +1,2 @@
+2026/12/02 10:46:23 [error] 5962#5962: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 10.77.1.40, server: _, request: "GET /up HTTP/1.1", upstream: "http://127.0.0.1:8000/up", host: "10.77.1.40"
+2026/12/02 10:46:24 [error] 5962#5962: *3 connect() failed (111: Connection refused) while connecting to upstream, client: 10.77.1.40, server: _, request: "GET /up HTTP/1.1", upstream: "http://127.0.0.1:8000/up", host: "10.77.1.40"

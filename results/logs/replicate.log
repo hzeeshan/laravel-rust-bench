@@ -1,0 +1,12 @@
+[08:21:13] run 20261202T082112Z-app-rust-ramp
+[08:21:13] switching bench-app to rust
+[08:21:17] k6 started (ramp against http://10.77.1.30)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 91 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 152 s  k6 running, 167 s  k6 running, 183 s  k6 running, 198 s  k6 running, 213 s  k6 running, 228 s  k6 running, 243 s  k6 running, 259 s  k6 running, 274 s  k6 running, 289 s  k6 running, 304 s  k6 running, 319 s  k6 running, 335 s  k6 running, 350 s  k6 running, 365 s  k6 running, 380 s  k6 running, 395 s  k6 running, 411 s  k6 running, 426 s  k6 running, 441 s  k6 running, 456 s  k6 running, 472 s  k6 running, 487 s  k6 running, 502 s  k6 running, 517 s  k6 running, 532 s  k6 running, 548 s  k6 running, 563 s  k6 running, 578 s  k6 running, 593 s  k6 running, 608 s  k6 running, 624 s  k6 running, 639 s  k6 running, 654 s  k6 running, 669 s  k6 running, 684 s  k6 running, 700 s  k6 running, 715 s  k6 running, 730 s  k6 running, 745 s  k6 running, 760 s  k6 running, 776 s  k6 running, 791 s  k6 running, 806 s  k6 running, 821 s  k6 running, 836 s  k6 running, 852 s  k6 running, 867 s  k6 running, 882 s  k6 running, 897 s  k6 running, 912 s  k6 running, 928 s  k6 running, 943 s  k6 running, 958 s  k6 running, 974 s  k6 running, 989 s  k6 running, 1004 s  k6 running, 1019 s  k6 running, 1035 s  k6 running, 1050 s  k6 running, 1065 s  k6 running, 1080 s  k6 running, 1095 s  k6 running, 1111 s  k6 running, 1126 s  k6 running, 1141 s  k6 running, 1156 s  k6 running, 1171 s  k6 running, 1187 s  k6 running, 1202 s
+[08:41:37] k6 finished (exit 0)
+[08:41:40] copying results to results/runs/20261202T082112Z-app-rust-ramp
+20261202T082112Z-app-rust-ramp: 1991.4 RPS (window at 1190s), p50 12.8 ms, p95 43.9 ms, p99 57.2 ms, failures 0, app CPU peak 56.5%, app memory peak 126.2 MiB
+[08:43:03] cooldown 60s
+[08:44:03] run 20261202T084403Z-app-octane-ramp
+[08:44:03] switching bench-app to octane
+[08:44:09] k6 started (ramp against http://10.77.1.30)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 30 s  k6 running, 45 s  k6 running, 61 sPHASE EXIT 0

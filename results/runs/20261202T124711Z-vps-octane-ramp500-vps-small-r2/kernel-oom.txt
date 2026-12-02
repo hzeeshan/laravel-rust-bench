@@ -1,0 +1,3 @@
+Dec 02 12:51:08 bench-vps kernel: sshd invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=0
+Dec 02 12:51:08 bench-vps kernel: oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/system.slice/mysql.service,task=mysqld,pid=4001,uid=108
+Dec 02 12:51:08 bench-vps kernel: Out of memory: Killed process 4001 (mysqld) total-vm:1406192kB, anon-rss:480280kB, file-rss:2816kB, shmem-rss:0kB, UID:108 pgtables:1352kB oom_score_adj:0

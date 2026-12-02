@@ -1,0 +1,15 @@
+# Secrets and per-run state
+.secrets/
+infra/inventory.env
+infra/known_hosts*
+.DS_Store
+results-local/
+
+# Raw k6 samples: up to 190 MB per run, kept locally
+results/**/samples.json.gz
+# Provisioning logs and raw copies pulled from the servers before deletion
+results/provision/
+results/servers-final/*/bench-runs/
+results/servers-final/*/rec/
+# htop frame dumps and test recordings; the GIFs and stills are kept
+results/recordings/*/

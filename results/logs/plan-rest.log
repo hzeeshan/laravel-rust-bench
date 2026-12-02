@@ -1,0 +1,345 @@
+[09:18:39] replicate phase finished; starting the rest
+[09:18:39] run 20261202T091839Z-app-octane-ramp500-app-gzip
+[09:18:39] switching bench-app to octane --accept-encoding pass
+[09:18:45] k6 started (ramp500 against http://10.77.1.30)
+  k6 running, 0 s  k6 running, 16 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 92 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 152 s  k6 running, 168 s  k6 running, 183 s  k6 running, 198 s  k6 running, 213 s  k6 running, 228 s  k6 running, 244 s  k6 running, 259 s  k6 running, 274 s  k6 running, 289 s  k6 running, 304 s
+[09:24:08] k6 finished (exit 0)
+[09:24:08] copying results to results/runs/20261202T091839Z-app-octane-ramp500-app-gzip
+20261202T091839Z-app-octane-ramp500-app-gzip: 156.0 RPS (window at 110s), p50 1972.7 ms, p95 2388.6 ms, p99 2431.8 ms, failures 47711, app CPU peak 99.9%, app memory peak 338.4 MiB
+[09:24:18] cooldown 30s
+[09:24:48] phase app-gzip done
+| box | variant | profile | label | runs | RPS | p50 ms | p95 ms | p99 ms | failures | app CPU peak % | app MiB peak | requests per EUR |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| app | fpm | hold | smoke | 1 | 50.0 | 18.6 | 41.1 | 44.2 | 0 | 53.5 | 161.0 | - |
+| app | octane | hold | smoke | 1 | 50.0 | 10.3 | 26.3 | 27.3 | 0 | 35.5 | 218.3 | - |
+| app | octane | ramp | - | 1 | 166.9 | 1,217.9 | 1,502.1 | 1,539.4 | 309,920 | 99.8 | 330.1 | 19,432,476 |
+| app | octane | ramp500 | app-gzip | 1 | 156.0 | 1,972.7 | 2,388.6 | 2,431.8 | 47,711 | 99.9 | 338.4 | 18,163,368 |
+| app | octane | steady | - | 1 | 50.0 | 10.7 | 27.8 | 29.7 | 0 | 35.7 | 219.5 | - |
+| app | rust | hold | smoke | 1 | 50.0 | 1.8 | 2.9 | 6.4 | 0 | 2.4 | 24.7 | - |
+| app | rust | ramp | - | 1 | 1,991.4 | 12.8 | 43.9 | 57.2 | 0 | 56.5 | 126.2 | 231,862,384 |
+| app | rust | steady | - | 1 | 50.0 | 1.8 | 2.3 | 4.3 | 0 | 2.6 | 114.4 | - |
+
+[09:24:48] FPM calibration rate: 150 RPS (90% of Octane's ramp result)
+[09:24:48] run 20261202T092448Z-app-fpm-hold-c4
+[09:24:48] switching bench-app to fpm --fpm-children 4
+[09:24:53] k6 started (hold against http://10.77.1.30)
+  k6 running, 1 s  k6 running, 16 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 92 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 152 s  k6 running, 167 s  k6 running, 182 s
+[09:28:14] k6 finished (exit 0)
+[09:28:14] copying results to results/runs/20261202T092448Z-app-fpm-hold-c4
+20261202T092448Z-app-fpm-hold-c4: 86.3 RPS (window at 0s), p50 2001.4 ms, p95 3282.0 ms, p99 3399.4 ms, failures 25121, app CPU peak 99.6%, app memory peak 150.6 MiB
+[09:28:22] cooldown 30s
+[09:28:52] run 20261202T092852Z-app-fpm-hold-c8
+[09:28:52] switching bench-app to fpm --fpm-children 8
+[09:28:57] k6 started (hold against http://10.77.1.30)
+  k6 running, 1 s  k6 running, 16 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 92 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 152 s  k6 running, 167 s  k6 running, 182 s
+[09:32:18] k6 finished (exit 0)
+[09:32:19] copying results to results/runs/20261202T092852Z-app-fpm-hold-c8
+20261202T092852Z-app-fpm-hold-c8: 82.3 RPS (window at 0s), p50 2238.0 ms, p95 3499.7 ms, p99 3591.9 ms, failures 25037, app CPU peak 100.0%, app memory peak 162.0 MiB
+[09:32:25] cooldown 30s
+[09:32:55] run 20261202T093255Z-app-fpm-hold-c16
+[09:32:55] switching bench-app to fpm --fpm-children 16
+[09:33:01] k6 started (hold against http://10.77.1.30)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 30 s  k6 running, 45 s  k6 running, 61 s  k6 running, 76 s  k6 running, 91 s  k6 running, 106 s  k6 running, 121 s  k6 running, 137 s  k6 running, 152 s  k6 running, 167 s  k6 running, 182 s
+[09:36:22] k6 finished (exit 0)
+[09:36:22] copying results to results/runs/20261202T093255Z-app-fpm-hold-c16
+20261202T093255Z-app-fpm-hold-c16: 79.4 RPS (window at 0s), p50 2351.4 ms, p95 3627.8 ms, p99 3756.4 ms, failures 25333, app CPU peak 100.0%, app memory peak 184.8 MiB
+[09:36:28] cooldown 30s
+[09:36:58] phase fpm-calibrate done
+| box | variant | profile | label | runs | RPS | p50 ms | p95 ms | p99 ms | failures | app CPU peak % | app MiB peak | requests per EUR |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| app | fpm | hold | c16 | 1 | 79.4 | 2,351.4 | 3,627.8 | 3,756.4 | 25,333 | 100.0 | 184.8 | - |
+| app | fpm | hold | c4 | 1 | 86.3 | 2,001.4 | 3,282.0 | 3,399.4 | 25,121 | 99.6 | 150.6 | - |
+| app | fpm | hold | c8 | 1 | 82.3 | 2,238.0 | 3,499.7 | 3,591.9 | 25,037 | 100.0 | 162.0 | - |
+| app | fpm | hold | smoke | 1 | 50.0 | 18.6 | 41.1 | 44.2 | 0 | 53.5 | 161.0 | - |
+| app | octane | hold | smoke | 1 | 50.0 | 10.3 | 26.3 | 27.3 | 0 | 35.5 | 218.3 | - |
+| app | octane | ramp | - | 1 | 166.9 | 1,217.9 | 1,502.1 | 1,539.4 | 309,920 | 99.8 | 330.1 | 19,432,476 |
+| app | octane | ramp500 | app-gzip | 1 | 156.0 | 1,972.7 | 2,388.6 | 2,431.8 | 47,711 | 99.9 | 338.4 | 18,163,368 |
+| app | octane | steady | - | 1 | 50.0 | 10.7 | 27.8 | 29.7 | 0 | 35.7 | 219.5 | - |
+| app | rust | hold | smoke | 1 | 50.0 | 1.8 | 2.9 | 6.4 | 0 | 2.4 | 24.7 | - |
+| app | rust | ramp | - | 1 | 1,991.4 | 12.8 | 43.9 | 57.2 | 0 | 56.5 | 126.2 | 231,862,384 |
+| app | rust | steady | - | 1 | 50.0 | 1.8 | 2.3 | 4.3 | 0 | 2.6 | 114.4 | - |
+
+[09:36:59] PHP-FPM workers chosen: 8
+[09:36:59] run 20261202T093659Z-app-fpm-ramp500-c8
+[09:36:59] switching bench-app to fpm --fpm-children 8
+[09:37:04] k6 started (ramp500 against http://10.77.1.30)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 30 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 91 s  k6 running, 106 s  k6 running, 122 s  k6 running, 137 s  k6 running, 152 s  k6 running, 167 s  k6 running, 182 s  k6 running, 198 s  k6 running, 213 s  k6 running, 228 s  k6 running, 243 s  k6 running, 258 s  k6 running, 274 s  k6 running, 289 s  k6 running, 304 s
+[09:42:27] k6 finished (exit 0)
+[09:42:27] copying results to results/runs/20261202T093659Z-app-fpm-ramp500-c8
+20261202T093659Z-app-fpm-ramp500-c8: 92.5 RPS (window at 70s), p50 2749.7 ms, p95 3311.5 ms, p99 3363.3 ms, failures 56279, app CPU peak 100.0%, app memory peak 162.1 MiB
+[09:42:35] cooldown 30s
+[09:43:05] run 20261202T094305Z-app-fpm-steady-c8
+[09:43:05] switching bench-app to fpm --fpm-children 8
+[09:43:10] k6 started (steady against http://10.77.1.30)
+  k6 running, 0 s  k6 running, 16 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 77 s  k6 running, 92 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 153 s  k6 running, 168 s  k6 running, 183 s  k6 running, 198 s  k6 running, 213 s  k6 running, 229 s  k6 running, 244 s  k6 running, 259 s  k6 running, 274 s  k6 running, 289 s
+[09:48:18] k6 finished (exit 0)
+[09:48:19] copying results to results/runs/20261202T094305Z-app-fpm-steady-c8
+20261202T094305Z-app-fpm-steady-c8: 50.0 RPS (window at 10s), p50 21.8 ms, p95 46.9 ms, p99 48.2 ms, failures 0, app CPU peak 57.9%, app memory peak 162.0 MiB
+[09:48:22] cooldown 30s
+[09:48:52] phase fpm done
+| box | variant | profile | label | runs | RPS | p50 ms | p95 ms | p99 ms | failures | app CPU peak % | app MiB peak | requests per EUR |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| app | fpm | hold | c16 | 1 | 79.4 | 2,351.4 | 3,627.8 | 3,756.4 | 25,333 | 100.0 | 184.8 | - |
+| app | fpm | hold | c4 | 1 | 86.3 | 2,001.4 | 3,282.0 | 3,399.4 | 25,121 | 99.6 | 150.6 | - |
+| app | fpm | hold | c8 | 1 | 82.3 | 2,238.0 | 3,499.7 | 3,591.9 | 25,037 | 100.0 | 162.0 | - |
+| app | fpm | hold | smoke | 1 | 50.0 | 18.6 | 41.1 | 44.2 | 0 | 53.5 | 161.0 | - |
+| app | fpm | ramp500 | c8 | 1 | 92.5 | 2,749.7 | 3,311.5 | 3,363.3 | 56,279 | 100.0 | 162.1 | 10,769,946 |
+| app | fpm | steady | c8 | 1 | 50.0 | 21.8 | 46.9 | 48.2 | 0 | 57.9 | 162.0 | - |
+| app | octane | hold | smoke | 1 | 50.0 | 10.3 | 26.3 | 27.3 | 0 | 35.5 | 218.3 | - |
+| app | octane | ramp | - | 1 | 166.9 | 1,217.9 | 1,502.1 | 1,539.4 | 309,920 | 99.8 | 330.1 | 19,432,476 |
+| app | octane | ramp500 | app-gzip | 1 | 156.0 | 1,972.7 | 2,388.6 | 2,431.8 | 47,711 | 99.9 | 338.4 | 18,163,368 |
+| app | octane | steady | - | 1 | 50.0 | 10.7 | 27.8 | 29.7 | 0 | 35.7 | 219.5 | - |
+| app | rust | hold | smoke | 1 | 50.0 | 1.8 | 2.9 | 6.4 | 0 | 2.4 | 24.7 | - |
+| app | rust | ramp | - | 1 | 1,991.4 | 12.8 | 43.9 | 57.2 | 0 | 56.5 | 126.2 | 231,862,384 |
+| app | rust | steady | - | 1 | 50.0 | 1.8 | 2.3 | 4.3 | 0 | 2.6 | 114.4 | - |
+
+linux	/boot/vmlinuz-6.8.0-151-generic root=UUID=1d032df2-72f0-4a5c-b481-3cfcf7feab57 ro  consoleblank=0 systemd.show_status=true console=tty1 console=ttyS0
+[09:49:38] bench-vps now has 2 vCPU(s) and 3819 MiB
+[09:49:38] run 20261202T094938Z-vps-rust-ramp-vps-full-r1
+[09:49:38] switching bench-vps to rust
+[09:49:44] k6 started (ramp against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 91 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 152 s  k6 running, 168 s  k6 running, 183 s  k6 running, 198 s  k6 running, 213 s  k6 running, 228 s  k6 running, 244 s  k6 running, 259 s  k6 running, 274 s  k6 running, 289 s  k6 running, 304 s  k6 running, 320 s  k6 running, 335 s  k6 running, 350 s  k6 running, 365 s  k6 running, 380 s  k6 running, 396 s  k6 running, 411 s  k6 running, 426 s  k6 running, 441 s  k6 running, 456 s  k6 running, 472 s  k6 running, 487 s  k6 running, 502 s  k6 running, 517 s  k6 running, 532 s  k6 running, 548 s  k6 running, 563 s  k6 running, 578 s  k6 running, 593 s  k6 running, 609 s  k6 running, 624 s  k6 running, 639 s  k6 running, 654 s  k6 running, 669 s  k6 running, 684 s  k6 running, 700 s  k6 running, 715 s  k6 running, 730 s  k6 running, 745 s  k6 running, 760 s  k6 running, 776 s  k6 running, 791 s  k6 running, 806 s  k6 running, 821 s  k6 running, 836 s  k6 running, 852 s  k6 running, 867 s  k6 running, 882 s  k6 running, 897 s  k6 running, 912 s  k6 running, 928 s  k6 running, 943 s  k6 running, 958 s  k6 running, 973 s  k6 running, 989 s  k6 running, 1004 s  k6 running, 1019 s  k6 running, 1034 s  k6 running, 1049 s  k6 running, 1065 s  k6 running, 1080 s  k6 running, 1095 s  k6 running, 1110 s  k6 running, 1125 s  k6 running, 1141 s  k6 running, 1156 s  k6 running, 1171 s  k6 running, 1186 s  k6 running, 1201 s
+[10:10:04] k6 finished (exit 0)
+[10:10:06] copying results to results/runs/20261202T094938Z-vps-rust-ramp-vps-full-r1
+20261202T094938Z-vps-rust-ramp-vps-full-r1: 1012.6 RPS (window at 1060s), p50 1606.0 ms, p95 1674.2 ms, p99 1697.9 ms, failures 0, app CPU peak 119.4%, app memory peak 188.8 MiB
+[10:11:43] cooldown 30s
+[10:12:13] run 20261202T101213Z-vps-octane-ramp500-vps-full-r1
+[10:12:13] switching bench-vps to octane
+[10:12:22] k6 started (ramp500 against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 91 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 152 s  k6 running, 167 s  k6 running, 183 s  k6 running, 198 s  k6 running, 213 s  k6 running, 228 s  k6 running, 243 s  k6 running, 259 s  k6 running, 274 s  k6 running, 289 s  k6 running, 304 s
+[10:17:45] k6 finished (exit 0)
+[10:17:45] copying results to results/runs/20261202T101213Z-vps-octane-ramp500-vps-full-r1
+20261202T101213Z-vps-octane-ramp500-vps-full-r1: 90.3 RPS (window at 60s), p50 1042.9 ms, p95 1712.8 ms, p99 1893.8 ms, failures 56139, app CPU peak 185.5%, app memory peak 326.0 MiB
+[10:17:51] cooldown 30s
+[10:18:21] run 20261202T101821Z-vps-fpm-ramp500-vps-full-r1
+[10:18:21] switching bench-vps to fpm --fpm-children 16
+[10:18:28] k6 started (ramp500 against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 30 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 91 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 152 s  k6 running, 167 s  k6 running, 183 s  k6 running, 198 s  k6 running, 213 s  k6 running, 228 s  k6 running, 243 s  k6 running, 259 s  k6 running, 274 s  k6 running, 289 s  k6 running, 304 s
+[10:23:51] k6 finished (exit 0)
+[10:23:51] copying results to results/runs/20261202T101821Z-vps-fpm-ramp500-vps-full-r1
+20261202T101821Z-vps-fpm-ramp500-vps-full-r1: 61.9 RPS (window at 50s), p50 3489.3 ms, p95 4553.3 ms, p99 4598.8 ms, failures 59125, app CPU peak 182.9%, app memory peak 176.6 MiB
+[10:23:57] cooldown 30s
+[10:24:27] run 20261202T102427Z-vps-rust-ramp-vps-full-r2
+[10:24:27] switching bench-vps to rust
+[10:24:33] k6 started (ramp against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 30 s  k6 running, 45 s  k6 running, 60 s  k6 running, 75 s  k6 running, 91 s  k6 running, 106 s  k6 running, 121 s  k6 running, 136 s  k6 running, 151 s  k6 running, 167 s  k6 running, 182 s  k6 running, 197 s  k6 running, 213 s  k6 running, 228 s  k6 running, 243 s  k6 running, 258 s  k6 running, 273 s  k6 running, 288 s  k6 running, 304 s  k6 running, 319 s  k6 running, 334 s  k6 running, 349 s  k6 running, 364 s  k6 running, 380 s  k6 running, 395 s  k6 running, 410 s  k6 running, 425 s  k6 running, 440 s  k6 running, 456 s  k6 running, 471 s  k6 running, 486 s  k6 running, 501 s  k6 running, 516 s  k6 running, 532 s  k6 running, 547 s  k6 running, 562 s  k6 running, 577 s  k6 running, 592 s  k6 running, 608 s  k6 running, 623 s  k6 running, 638 s  k6 running, 653 s  k6 running, 668 s  k6 running, 684 s  k6 running, 699 s  k6 running, 714 s  k6 running, 729 s  k6 running, 744 s  k6 running, 760 s  k6 running, 775 s  k6 running, 790 s  k6 running, 805 s  k6 running, 821 s  k6 running, 836 s  k6 running, 851 s  k6 running, 866 s  k6 running, 881 s  k6 running, 896 s  k6 running, 912 s  k6 running, 927 s  k6 running, 942 s  k6 running, 957 s  k6 running, 972 s  k6 running, 988 s  k6 running, 1003 s  k6 running, 1018 s  k6 running, 1033 s  k6 running, 1049 s  k6 running, 1064 s  k6 running, 1079 s  k6 running, 1094 s  k6 running, 1109 s  k6 running, 1125 s  k6 running, 1140 s  k6 running, 1155 s  k6 running, 1170 s  k6 running, 1185 s  k6 running, 1200 s
+[10:44:52] k6 finished (exit 0)
+[10:44:54] copying results to results/runs/20261202T102427Z-vps-rust-ramp-vps-full-r2
+20261202T102427Z-vps-rust-ramp-vps-full-r2: 1018.8 RPS (window at 1130s), p50 1570.7 ms, p95 1727.5 ms, p99 1783.2 ms, failures 0, app CPU peak 121.6%, app memory peak 280.3 MiB
+[10:45:52] cooldown 30s
+[10:46:22] run 20261202T104622Z-vps-octane-ramp500-vps-full-r2
+[10:46:22] switching bench-vps to octane
+[10:46:30] k6 started (ramp500 against http://10.77.1.40)
+  k6 running, 1 s  k6 running, 16 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 77 s  k6 running, 92 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 153 s  k6 running, 168 s  k6 running, 183 s  k6 running, 198 s  k6 running, 213 s  k6 running, 229 s  k6 running, 244 s  k6 running, 260 s  k6 running, 275 s  k6 running, 290 s  k6 running, 305 s
+[10:51:55] k6 finished (exit 0)
+[10:51:56] copying results to results/runs/20261202T104622Z-vps-octane-ramp500-vps-full-r2
+20261202T104622Z-vps-octane-ramp500-vps-full-r2: 95.3 RPS (window at 70s), p50 2013.2 ms, p95 2908.9 ms, p99 3037.5 ms, failures 55805, app CPU peak 185.3%, app memory peak 329.4 MiB
+[10:52:07] cooldown 30s
+[10:52:37] run 20261202T105237Z-vps-fpm-ramp500-vps-full-r2
+[10:52:38] switching bench-vps to fpm --fpm-children 16
+[10:52:46] k6 started (ramp500 against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 30 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 91 s  k6 running, 106 s  k6 running, 122 s  k6 running, 137 s  k6 running, 152 s  k6 running, 167 s  k6 running, 182 s  k6 running, 198 s  k6 running, 213 s  k6 running, 228 s  k6 running, 243 s  k6 running, 258 s  k6 running, 274 s  k6 running, 289 s  k6 running, 304 s
+[10:58:09] k6 finished (exit 0)
+[10:58:09] copying results to results/runs/20261202T105237Z-vps-fpm-ramp500-vps-full-r2
+20261202T105237Z-vps-fpm-ramp500-vps-full-r2: 66.0 RPS (window at 50s), p50 2571.5 ms, p95 3509.6 ms, p99 3649.5 ms, failures 58797, app CPU peak 183.4%, app memory peak 177.0 MiB
+[10:58:14] cooldown 30s
+[10:58:44] run 20261202T105844Z-vps-rust-ramp-vps-full-r3
+[10:58:44] switching bench-vps to rust
+[10:58:50] k6 started (ramp against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 30 s  k6 running, 45 s  k6 running, 61 s  k6 running, 76 s  k6 running, 91 s  k6 running, 106 s  k6 running, 121 s  k6 running, 137 s  k6 running, 152 s  k6 running, 167 s  k6 running, 182 s  k6 running, 197 s  k6 running, 213 s  k6 running, 228 s  k6 running, 243 s  k6 running, 258 s  k6 running, 274 s  k6 running, 289 s  k6 running, 304 s  k6 running, 319 s  k6 running, 334 s  k6 running, 350 s  k6 running, 365 s  k6 running, 380 s  k6 running, 395 s  k6 running, 410 s  k6 running, 426 s  k6 running, 441 s  k6 running, 456 s  k6 running, 471 s  k6 running, 487 s  k6 running, 502 s  k6 running, 517 s  k6 running, 532 s  k6 running, 547 s  k6 running, 562 s  k6 running, 578 s  k6 running, 593 s  k6 running, 608 s  k6 running, 623 s  k6 running, 638 s  k6 running, 654 s  k6 running, 669 s  k6 running, 684 s  k6 running, 699 s  k6 running, 715 s  k6 running, 730 s  k6 running, 745 s  k6 running, 760 s  k6 running, 775 s  k6 running, 790 s  k6 running, 806 s  k6 running, 821 s  k6 running, 837 s  k6 running, 852 s  k6 running, 867 s  k6 running, 882 s  k6 running, 898 s  k6 running, 913 s  k6 running, 928 s  k6 running, 943 s  k6 running, 958 s  k6 running, 974 s  k6 running, 989 s  k6 running, 1004 s  k6 running, 1019 s  k6 running, 1034 s  k6 running, 1049 s  k6 running, 1065 s  k6 running, 1080 s  k6 running, 1095 s  k6 running, 1110 s  k6 running, 1126 s  k6 running, 1141 s  k6 running, 1156 s  k6 running, 1171 s  k6 running, 1186 s  k6 running, 1201 s
+[11:19:10] k6 finished (exit 0)
+[11:19:13] copying results to results/runs/20261202T105844Z-vps-rust-ramp-vps-full-r3
+20261202T105844Z-vps-rust-ramp-vps-full-r3: 993.9 RPS (window at 990s), p50 1636.9 ms, p95 1725.1 ms, p99 1743.2 ms, failures 0, app CPU peak 121.0%, app memory peak 285.9 MiB
+[11:20:35] cooldown 30s
+[11:21:05] run 20261202T112105Z-vps-octane-ramp500-vps-full-r3
+[11:21:05] switching bench-vps to octane
+[11:21:12] k6 started (ramp500 against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 16 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 92 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 152 s  k6 running, 168 s  k6 running, 183 s  k6 running, 198 s  k6 running, 213 s  k6 running, 228 s  k6 running, 244 s  k6 running, 259 s  k6 running, 274 s  k6 running, 289 s  k6 running, 304 s
+[11:26:35] k6 finished (exit 0)
+[11:26:36] copying results to results/runs/20261202T112105Z-vps-octane-ramp500-vps-full-r3
+20261202T112105Z-vps-octane-ramp500-vps-full-r3: 88.3 RPS (window at 50s), p50 127.9 ms, p95 398.1 ms, p99 499.7 ms, failures 56539, app CPU peak 185.6%, app memory peak 329.1 MiB
+[11:26:41] cooldown 30s
+[11:27:11] run 20261202T112711Z-vps-fpm-ramp500-vps-full-r3
+[11:27:11] switching bench-vps to fpm --fpm-children 16
+[11:27:17] k6 started (ramp500 against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 16 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 92 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 152 s  k6 running, 168 s  k6 running, 183 s  k6 running, 198 s  k6 running, 213 s  k6 running, 229 s  k6 running, 244 s  k6 running, 259 s  k6 running, 274 s  k6 running, 289 s  k6 running, 305 s
+[11:32:40] k6 finished (exit 0)
+[11:32:41] copying results to results/runs/20261202T112711Z-vps-fpm-ramp500-vps-full-r3
+20261202T112711Z-vps-fpm-ramp500-vps-full-r3: 57.4 RPS (window at 40s), p50 1758.4 ms, p95 2729.5 ms, p99 2825.4 ms, failures 59339, app CPU peak 183.3%, app memory peak 177.5 MiB
+[11:32:47] cooldown 30s
+[11:33:17] run 20261202T113317Z-vps-rust-steady-vps-full-r1
+[11:33:17] switching bench-vps to rust
+[11:33:23] k6 started (steady against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 30 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 91 s  k6 running, 106 s  k6 running, 121 s  k6 running, 137 s  k6 running, 152 s  k6 running, 167 s  k6 running, 183 s  k6 running, 198 s  k6 running, 213 s  k6 running, 228 s  k6 running, 243 s  k6 running, 259 s  k6 running, 274 s  k6 running, 290 s
+[11:38:31] k6 finished (exit 0)
+[11:38:32] copying results to results/runs/20261202T113317Z-vps-rust-steady-vps-full-r1
+20261202T113317Z-vps-rust-steady-vps-full-r1: 50.0 RPS (window at 10s), p50 5.1 ms, p95 9.8 ms, p99 11.7 ms, failures 0, app CPU peak 11.5%, app memory peak 116.0 MiB
+[11:38:39] cooldown 30s
+[11:39:09] run 20261202T113909Z-vps-octane-steady-vps-full-r1
+[11:39:09] switching bench-vps to octane
+[11:39:17] k6 started (steady against http://10.77.1.40)
+  k6 running, 1 s  k6 running, 16 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 77 s  k6 running, 92 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 153 s  k6 running, 168 s  k6 running, 183 s  k6 running, 198 s  k6 running, 213 s  k6 running, 229 s  k6 running, 244 s  k6 running, 259 s  k6 running, 274 s  k6 running, 289 s
+[11:44:25] k6 finished (exit 0)
+[11:44:26] copying results to results/runs/20261202T113909Z-vps-octane-steady-vps-full-r1
+20261202T113909Z-vps-octane-steady-vps-full-r1: 50.2 RPS (window at 50s), p50 36.0 ms, p95 60.2 ms, p99 66.5 ms, failures 0, app CPU peak 131.4%, app memory peak 223.1 MiB
+[11:44:34] cooldown 30s
+[11:45:04] run 20261202T114504Z-vps-fpm-steady-vps-full-r1
+[11:45:04] switching bench-vps to fpm --fpm-children 16
+[11:45:11] k6 started (steady against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 30 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 92 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 153 s  k6 running, 168 s  k6 running, 183 s  k6 running, 198 s  k6 running, 213 s  k6 running, 229 s  k6 running, 244 s  k6 running, 259 s  k6 running, 274 s  k6 running, 289 s
+[11:50:19] k6 finished (exit 0)
+[11:50:19] copying results to results/runs/20261202T114504Z-vps-fpm-steady-vps-full-r1
+20261202T114504Z-vps-fpm-steady-vps-full-r1: 50.1 RPS (window at 20s), p50 43.6 ms, p95 82.4 ms, p99 100.5 ms, failures 0, app CPU peak 156.7%, app memory peak 177.5 MiB
+[11:50:29] cooldown 30s
+[11:50:59] phase vps-full done
+| box | variant | profile | label | runs | RPS | p50 ms | p95 ms | p99 ms | failures | app CPU peak % | app MiB peak | requests per EUR |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| app | fpm | hold | c16 | 1 | 79.4 | 2,351.4 | 3,627.8 | 3,756.4 | 25,333 | 100.0 | 184.8 | - |
+| app | fpm | hold | c4 | 1 | 86.3 | 2,001.4 | 3,282.0 | 3,399.4 | 25,121 | 99.6 | 150.6 | - |
+| app | fpm | hold | c8 | 1 | 82.3 | 2,238.0 | 3,499.7 | 3,591.9 | 25,037 | 100.0 | 162.0 | - |
+| app | fpm | hold | smoke | 1 | 50.0 | 18.6 | 41.1 | 44.2 | 0 | 53.5 | 161.0 | - |
+| app | fpm | ramp500 | c8 | 1 | 92.5 | 2,749.7 | 3,311.5 | 3,363.3 | 56,279 | 100.0 | 162.1 | 10,769,946 |
+| app | fpm | steady | c8 | 1 | 50.0 | 21.8 | 46.9 | 48.2 | 0 | 57.9 | 162.0 | - |
+| app | octane | hold | smoke | 1 | 50.0 | 10.3 | 26.3 | 27.3 | 0 | 35.5 | 218.3 | - |
+| app | octane | ramp | - | 1 | 166.9 | 1,217.9 | 1,502.1 | 1,539.4 | 309,920 | 99.8 | 330.1 | 19,432,476 |
+| app | octane | ramp500 | app-gzip | 1 | 156.0 | 1,972.7 | 2,388.6 | 2,431.8 | 47,711 | 99.9 | 338.4 | 18,163,368 |
+| app | octane | steady | - | 1 | 50.0 | 10.7 | 27.8 | 29.7 | 0 | 35.7 | 219.5 | - |
+| app | rust | hold | smoke | 1 | 50.0 | 1.8 | 2.9 | 6.4 | 0 | 2.4 | 24.7 | - |
+| app | rust | ramp | - | 1 | 1,991.4 | 12.8 | 43.9 | 57.2 | 0 | 56.5 | 126.2 | 231,862,384 |
+| app | rust | steady | - | 1 | 50.0 | 1.8 | 2.3 | 4.3 | 0 | 2.6 | 114.4 | - |
+| vps | fpm | ramp500 | vps-full | 3 | 61.9 | 2,571.5 | 3,509.6 | 3,649.5 | 59,125 | 183.3 | 177.0 | 21,955,281 |
+| vps | fpm | steady | vps-full | 1 | 50.1 | 43.6 | 82.4 | 100.5 | 0 | 156.7 | 177.5 | - |
+| vps | octane | ramp500 | vps-full | 3 | 90.3 | 1,042.9 | 1,712.8 | 1,893.8 | 56,139 | 185.5 | 329.1 | 32,028,463 |
+| vps | octane | steady | vps-full | 1 | 50.2 | 36.0 | 60.2 | 66.5 | 0 | 131.4 | 223.1 | - |
+| vps | rust | ramp | vps-full | 3 | 1,012.6 | 1,606.0 | 1,725.1 | 1,743.2 | 0 | 121.0 | 280.3 | 359,158,598 |
+| vps | rust | steady | vps-full | 1 | 50.0 | 5.1 | 9.8 | 11.7 | 0 | 11.5 | 116.0 | - |
+
+linux	/boot/vmlinuz-6.8.0-151-generic root=UUID=1d032df2-72f0-4a5c-b481-3cfcf7feab57 ro  consoleblank=0 systemd.show_status=true console=tty1 console=ttyS0 maxcpus=1 mem=1G
+[11:51:40] bench-vps now has 1 vCPU(s) and 961 MiB
+[11:51:40] run 20261202T115140Z-vps-rust-ramp-vps-small-r1
+[11:51:40] switching bench-vps to rust
+[11:51:46] k6 started (ramp against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 91 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 152 s  k6 running, 167 s  k6 running, 183 s  k6 running, 198 s  k6 running, 213 s  k6 running, 228 s  k6 running, 244 s  k6 running, 259 s  k6 running, 274 s  k6 running, 289 s  k6 running, 304 s  k6 running, 320 s  k6 running, 335 s  k6 running, 350 s  k6 running, 366 s  k6 running, 381 s  k6 running, 396 s  k6 running, 411 s  k6 running, 426 s  k6 running, 441 s  k6 running, 456 s  k6 running, 472 s  k6 running, 487 s  k6 running, 502 s  k6 running, 517 s  k6 running, 532 s  k6 running, 547 s  k6 running, 563 s  k6 running, 578 s  k6 running, 593 s  k6 running, 609 s  k6 running, 624 s  k6 running, 639 s  k6 running, 654 s  k6 running, 669 s  k6 running, 684 s  k6 running, 699 s  k6 running, 715 s  k6 running, 730 s  k6 running, 745 s  k6 running, 760 s  k6 running, 775 s  k6 running, 790 s  k6 running, 806 s  k6 running, 821 s  k6 running, 836 s  k6 running, 851 s  k6 running, 866 s  k6 running, 881 s  k6 running, 896 s  k6 running, 912 s  k6 running, 927 s  k6 running, 942 s  k6 running, 957 s  k6 running, 972 s  k6 running, 987 s  k6 running, 1003 s  k6 running, 1018 s  k6 running, 1033 s  k6 running, 1048 s  k6 running, 1063 s  k6 running, 1078 s  k6 running, 1093 s  k6 running, 1109 s  k6 running, 1124 s  k6 running, 1139 s  k6 running, 1154 s  k6 running, 1170 s  k6 running, 1186 s  k6 running, 1201 s
+[12:12:06] k6 finished (exit 0)
+[12:12:08] copying results to results/runs/20261202T115140Z-vps-rust-ramp-vps-small-r1
+20261202T115140Z-vps-rust-ramp-vps-small-r1: 564.0 RPS (window at 330s), p50 37.6 ms, p95 176.0 ms, p99 220.0 ms, failures 0, app CPU peak 60.4%, app memory peak 165.7 MiB
+[12:12:49] cooldown 30s
+[12:13:19] run 20261202T121319Z-vps-octane-ramp500-vps-small-r1
+[12:13:19] switching bench-vps to octane
+[12:13:28] k6 started (ramp500 against http://10.77.1.40)
+  k6 running, 1 s  k6 running, 16 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 91 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 152 s  k6 running, 167 s  k6 running, 182 s  k6 running, 198 s  k6 running, 213 s  k6 running, 228 s  k6 running, 243 s  k6 running, 258 s  k6 running, 273 s  k6 running, 288 s  k6 running, 304 s
+[12:18:50] k6 finished (exit 0)
+[12:18:51] copying results to results/runs/20261202T121319Z-vps-octane-ramp500-vps-small-r1
+20261202T121319Z-vps-octane-ramp500-vps-small-r1: 43.8 RPS (window at 30s), p50 1166.4 ms, p95 2328.0 ms, p99 2435.6 ms, failures 60123, app CPU peak 91.8%, app memory peak 247.7 MiB
+[12:18:56] cooldown 30s
+[12:19:26] run 20261202T121926Z-vps-fpm-ramp500-vps-small-r1
+[12:19:26] switching bench-vps to fpm --fpm-children 8
+[12:19:34] k6 started (ramp500 against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 30 s  k6 running, 45 s  k6 running, 60 s  k6 running, 76 s  k6 running, 91 s  k6 running, 106 s  k6 running, 121 s  k6 running, 136 s  k6 running, 151 s  k6 running, 167 s  k6 running, 182 s  k6 running, 197 s  k6 running, 212 s  k6 running, 227 s  k6 running, 242 s  k6 running, 257 s  k6 running, 273 s  k6 running, 288 s  k6 running, 303 s
+[12:24:55] k6 finished (exit 0)
+[12:24:56] copying results to results/runs/20261202T121926Z-vps-fpm-ramp500-vps-small-r1
+20261202T121926Z-vps-fpm-ramp500-vps-small-r1: 29.4 RPS (window at 20s), p50 873.6 ms, p95 2618.4 ms, p99 2805.2 ms, failures 61016, app CPU peak 90.6%, app memory peak 111.8 MiB
+[12:25:03] cooldown 30s
+[12:25:33] run 20261202T122533Z-vps-rust-ramp-vps-small-r2
+[12:25:33] switching bench-vps to rust
+[12:25:39] k6 started (ramp against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 91 s  k6 running, 106 s  k6 running, 121 s  k6 running, 137 s  k6 running, 152 s  k6 running, 167 s  k6 running, 182 s  k6 running, 197 s  k6 running, 212 s  k6 running, 228 s  k6 running, 243 s  k6 running, 258 s  k6 running, 273 s  k6 running, 288 s  k6 running, 303 s  k6 running, 319 s  k6 running, 334 s  k6 running, 349 s  k6 running, 364 s  k6 running, 379 s  k6 running, 394 s  k6 running, 409 s  k6 running, 425 s  k6 running, 440 s  k6 running, 455 s  k6 running, 470 s  k6 running, 485 s  k6 running, 501 s  k6 running, 516 s  k6 running, 531 s  k6 running, 546 s  k6 running, 561 s  k6 running, 576 s  k6 running, 592 s  k6 running, 607 s  k6 running, 622 s  k6 running, 637 s  k6 running, 652 s  k6 running, 667 s  k6 running, 683 s  k6 running, 698 s  k6 running, 713 s  k6 running, 728 s  k6 running, 743 s  k6 running, 758 s  k6 running, 774 s  k6 running, 789 s  k6 running, 804 s  k6 running, 819 s  k6 running, 834 s  k6 running, 850 s  k6 running, 865 s  k6 running, 880 s  k6 running, 895 s  k6 running, 910 s  k6 running, 926 s  k6 running, 941 s  k6 running, 956 s  k6 running, 971 s  k6 running, 986 s  k6 running, 1002 s  k6 running, 1017 s  k6 running, 1032 s  k6 running, 1047 s  k6 running, 1062 s  k6 running, 1078 s  k6 running, 1093 s  k6 running, 1108 s  k6 running, 1123 s  k6 running, 1138 s  k6 running, 1154 s  k6 running, 1169 s  k6 running, 1184 s  k6 running, 1199 s
+[12:45:57] k6 finished (exit 0)
+[12:45:59] copying results to results/runs/20261202T122533Z-vps-rust-ramp-vps-small-r2
+20261202T122533Z-vps-rust-ramp-vps-small-r2: 562.2 RPS (window at 660s), p50 2906.3 ms, p95 3139.6 ms, p99 3234.2 ms, failures 0, app CPU peak 59.8%, app memory peak 185.8 MiB
+[12:46:41] cooldown 30s
+[12:47:11] run 20261202T124711Z-vps-octane-ramp500-vps-small-r2
+[12:47:11] switching bench-vps to octane
+[12:47:22] k6 started (ramp500 against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 30 s  k6 running, 45 s  k6 running, 60 s  k6 running, 76 s  k6 running, 91 s  k6 running, 106 s  k6 running, 121 s  k6 running, 136 s  k6 running, 152 s  k6 running, 167 s  k6 running, 182 s  k6 running, 197 s  k6 running, 212 s  k6 running, 228 s  k6 running, 243 s  k6 running, 258 s  k6 running, 273 s  k6 running, 288 s  k6 running, 304 s
+[12:52:44] k6 finished (exit 0)
+[12:52:45] copying results to results/runs/20261202T124711Z-vps-octane-ramp500-vps-small-r2
+20261202T124711Z-vps-octane-ramp500-vps-small-r2: 44.5 RPS (window at 30s), p50 770.6 ms, p95 2112.2 ms, p99 2271.8 ms, failures 60038, app CPU peak 91.6%, app memory peak 261.5 MiB
+[12:52:50] cooldown 30s
+[12:53:20] run 20261202T125320Z-vps-fpm-ramp500-vps-small-r2
+[12:53:20] switching bench-vps to fpm --fpm-children 8
+[12:53:28] k6 started (ramp500 against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 30 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 91 s  k6 running, 106 s  k6 running, 122 s  k6 running, 137 s  k6 running, 152 s  k6 running, 167 s  k6 running, 182 s  k6 running, 198 s  k6 running, 213 s  k6 running, 228 s  k6 running, 243 s  k6 running, 258 s  k6 running, 274 s  k6 running, 289 s  k6 running, 304 s
+[12:58:51] k6 finished (exit 0)
+[12:58:52] copying results to results/runs/20261202T125320Z-vps-fpm-ramp500-vps-small-r2
+20261202T125320Z-vps-fpm-ramp500-vps-small-r2: 31.0 RPS (window at 20s), p50 1572.2 ms, p95 2604.1 ms, p99 2699.8 ms, failures 60964, app CPU peak 89.6%, app memory peak 105.6 MiB
+[12:58:56] cooldown 30s
+[12:59:26] run 20261202T125926Z-vps-rust-ramp-vps-small-r3
+[12:59:26] switching bench-vps to rust
+[12:59:33] k6 started (ramp against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 30 s  k6 running, 45 s  k6 running, 61 s  k6 running, 76 s  k6 running, 91 s  k6 running, 106 s  k6 running, 122 s  k6 running, 137 s  k6 running, 152 s  k6 running, 167 s  k6 running, 182 s  k6 running, 198 s  k6 running, 213 s  k6 running, 228 s  k6 running, 243 s  k6 running, 258 s  k6 running, 274 s  k6 running, 289 s  k6 running, 304 s  k6 running, 319 s  k6 running, 334 s  k6 running, 350 s  k6 running, 365 s  k6 running, 380 s  k6 running, 395 s  k6 running, 410 s  k6 running, 426 s  k6 running, 441 s  k6 running, 456 s  k6 running, 471 s  k6 running, 486 s  k6 running, 502 s  k6 running, 517 s  k6 running, 532 s  k6 running, 547 s  k6 running, 562 s  k6 running, 578 s  k6 running, 593 s  k6 running, 608 s  k6 running, 623 s  k6 running, 638 s  k6 running, 654 s  k6 running, 669 s  k6 running, 684 s  k6 running, 700 s  k6 running, 715 s  k6 running, 730 s  k6 running, 745 s  k6 running, 761 s  k6 running, 776 s  k6 running, 793 s  k6 running, 808 s  k6 running, 823 s  k6 running, 839 s  k6 running, 855 s  k6 running, 870 s  k6 running, 885 s  k6 running, 900 s  k6 running, 916 s  k6 running, 931 s  k6 running, 946 s  k6 running, 961 s  k6 running, 977 s  k6 running, 992 s  k6 running, 1008 s  k6 running, 1023 s  k6 running, 1038 s  k6 running, 1054 s  k6 running, 1069 s  k6 running, 1085 s  k6 running, 1100 s  k6 running, 1116 s  k6 running, 1131 s  k6 running, 1146 s  k6 running, 1161 s  k6 running, 1176 s  k6 running, 1192 s
+[13:19:43] k6 finished (exit 0)
+[13:19:45] copying results to results/runs/20261202T125926Z-vps-rust-ramp-vps-small-r3
+20261202T125926Z-vps-rust-ramp-vps-small-r3: 562.3 RPS (window at 1080s), p50 2804.8 ms, p95 3347.7 ms, p99 3384.4 ms, failures 0, app CPU peak 59.5%, app memory peak 177.9 MiB
+[13:21:04] cooldown 30s
+[13:21:34] run 20261202T132134Z-vps-octane-ramp500-vps-small-r3
+[13:21:34] switching bench-vps to octane
+[13:21:44] k6 started (ramp500 against http://10.77.1.40)
+  k6 running, 1 s  k6 running, 16 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 77 s  k6 running, 92 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 153 s  k6 running, 168 s  k6 running, 183 s  k6 running, 198 s  k6 running, 213 s  k6 running, 229 s  k6 running, 244 s  k6 running, 259 s  k6 running, 274 s  k6 running, 289 s  k6 running, 305 s
+[13:27:07] k6 finished (exit 0)
+[13:27:08] copying results to results/runs/20261202T132134Z-vps-octane-ramp500-vps-small-r3
+20261202T132134Z-vps-octane-ramp500-vps-small-r3: 45.2 RPS (window at 30s), p50 1444.8 ms, p95 2422.1 ms, p99 2528.1 ms, failures 60184, app CPU peak 91.4%, app memory peak 249.3 MiB
+[13:27:16] cooldown 30s
+[13:27:46] run 20261202T132746Z-vps-fpm-ramp500-vps-small-r3
+[13:27:46] switching bench-vps to fpm --fpm-children 8
+[13:27:53] k6 started (ramp500 against http://10.77.1.40)
+  k6 running, 1 s  k6 running, 16 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 77 s  k6 running, 92 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 153 s  k6 running, 168 s  k6 running, 183 s  k6 running, 198 s  k6 running, 213 s  k6 running, 229 s  k6 running, 244 s  k6 running, 259 s  k6 running, 274 s  k6 running, 290 s  k6 running, 305 s
+[13:33:16] k6 finished (exit 0)
+[13:33:17] copying results to results/runs/20261202T132746Z-vps-fpm-ramp500-vps-small-r3
+20261202T132746Z-vps-fpm-ramp500-vps-small-r3: 32.4 RPS (window at 20s), p50 729.0 ms, p95 1944.3 ms, p99 2075.7 ms, failures 60914, app CPU peak 89.7%, app memory peak 107.5 MiB
+[13:33:24] cooldown 30s
+[13:33:54] run 20261202T133354Z-vps-rust-steady-vps-small-r1
+[13:33:54] switching bench-vps to rust
+[13:34:00] k6 started (steady against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 91 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 152 s  k6 running, 167 s  k6 running, 183 s  k6 running, 198 s  k6 running, 213 s  k6 running, 228 s  k6 running, 243 s  k6 running, 259 s  k6 running, 274 s  k6 running, 289 s
+[13:39:07] k6 finished (exit 0)
+[13:39:08] copying results to results/runs/20261202T133354Z-vps-rust-steady-vps-small-r1
+20261202T133354Z-vps-rust-steady-vps-small-r1: 50.0 RPS (window at 10s), p50 7.5 ms, p95 16.3 ms, p99 18.3 ms, failures 0, app CPU peak 11.7%, app memory peak 41.3 MiB
+[13:39:11] cooldown 30s
+[13:39:41] run 20261202T133941Z-vps-octane-steady-vps-small-r1
+[13:39:41] switching bench-vps to octane
+[13:39:51] k6 started (steady against http://10.77.1.40)
+  k6 running, 0 s  k6 running, 15 s  k6 running, 30 s  k6 running, 46 s  k6 running, 61 s  k6 running, 76 s  k6 running, 91 s  k6 running, 106 s  k6 running, 121 s  k6 running, 137 s  k6 running, 152 s  k6 running, 167 s  k6 running, 182 s  k6 running, 197 s  k6 running, 213 s  k6 running, 228 s  k6 running, 243 s  k6 running, 258 s  k6 running, 274 s  k6 running, 289 s  k6 running, 304 s
+[13:45:13] k6 finished (exit 0)
+[13:45:14] copying results to results/runs/20261202T133941Z-vps-octane-steady-vps-small-r1
+20261202T133941Z-vps-octane-steady-vps-small-r1: 50.8 RPS (window at 160s), p50 4840.2 ms, p95 4927.0 ms, p99 4948.2 ms, failures 9969, app CPU peak 91.8%, app memory peak 229.2 MiB
+[13:45:16] cooldown 30s
+[13:45:46] run 20261202T134546Z-vps-fpm-steady-vps-small-r1
+[13:45:46] switching bench-vps to fpm --fpm-children 8
+[13:45:53] k6 started (steady against http://10.77.1.40)
+  k6 running, 1 s  k6 running, 16 s  k6 running, 31 s  k6 running, 46 s  k6 running, 61 s  k6 running, 77 s  k6 running, 92 s  k6 running, 107 s  k6 running, 122 s  k6 running, 137 s  k6 running, 153 s  k6 running, 168 s  k6 running, 183 s  k6 running, 198 s  k6 running, 213 s  k6 running, 229 s  k6 running, 244 s  k6 running, 259 s  k6 running, 274 s  k6 running, 290 s  k6 running, 305 s
+[13:51:16] k6 finished (exit 0)
+[13:51:17] copying results to results/runs/20261202T134546Z-vps-fpm-steady-vps-small-r1
+20261202T134546Z-vps-fpm-steady-vps-small-r1: 28.4 RPS (window at 0s), p50 2000.9 ms, p95 3832.7 ms, p99 4001.7 ms, failures 14579, app CPU peak 91.0%, app memory peak 151.7 MiB
+[13:51:19] cooldown 30s
+[13:51:49] phase vps-small done
+| box | variant | profile | label | runs | RPS | p50 ms | p95 ms | p99 ms | failures | app CPU peak % | app MiB peak | requests per EUR |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| app | fpm | hold | c16 | 1 | 79.4 | 2,351.4 | 3,627.8 | 3,756.4 | 25,333 | 100.0 | 184.8 | - |
+| app | fpm | hold | c4 | 1 | 86.3 | 2,001.4 | 3,282.0 | 3,399.4 | 25,121 | 99.6 | 150.6 | - |
+| app | fpm | hold | c8 | 1 | 82.3 | 2,238.0 | 3,499.7 | 3,591.9 | 25,037 | 100.0 | 162.0 | - |
+| app | fpm | hold | smoke | 1 | 50.0 | 18.6 | 41.1 | 44.2 | 0 | 53.5 | 161.0 | - |
+| app | fpm | ramp500 | c8 | 1 | 92.5 | 2,749.7 | 3,311.5 | 3,363.3 | 56,279 | 100.0 | 162.1 | 10,769,946 |
+| app | fpm | steady | c8 | 1 | 50.0 | 21.8 | 46.9 | 48.2 | 0 | 57.9 | 162.0 | - |
+| app | octane | hold | smoke | 1 | 50.0 | 10.3 | 26.3 | 27.3 | 0 | 35.5 | 218.3 | - |
+| app | octane | ramp | - | 1 | 166.9 | 1,217.9 | 1,502.1 | 1,539.4 | 309,920 | 99.8 | 330.1 | 19,432,476 |
+| app | octane | ramp500 | app-gzip | 1 | 156.0 | 1,972.7 | 2,388.6 | 2,431.8 | 47,711 | 99.9 | 338.4 | 18,163,368 |
+| app | octane | steady | - | 1 | 50.0 | 10.7 | 27.8 | 29.7 | 0 | 35.7 | 219.5 | - |
+| app | rust | hold | smoke | 1 | 50.0 | 1.8 | 2.9 | 6.4 | 0 | 2.4 | 24.7 | - |
+| app | rust | ramp | - | 1 | 1,991.4 | 12.8 | 43.9 | 57.2 | 0 | 56.5 | 126.2 | 231,862,384 |
+| app | rust | steady | - | 1 | 50.0 | 1.8 | 2.3 | 4.3 | 0 | 2.6 | 114.4 | - |
+| vps | fpm | ramp500 | vps-full | 3 | 61.9 | 2,571.5 | 3,509.6 | 3,649.5 | 59,125 | 183.3 | 177.0 | 21,955,281 |
+| vps | fpm | ramp500 | vps-small | 3 | 31.0 | 873.6 | 2,604.1 | 2,699.8 | 60,964 | 89.7 | 107.5 | 10,995,375 |
+| vps | fpm | steady | vps-full | 1 | 50.1 | 43.6 | 82.4 | 100.5 | 0 | 156.7 | 177.5 | - |
+| vps | fpm | steady | vps-small | 1 | 28.4 | 2,000.9 | 3,832.7 | 4,001.7 | 14,579 | 91.0 | 151.7 | - |
+| vps | octane | ramp500 | vps-full | 3 | 90.3 | 1,042.9 | 1,712.8 | 1,893.8 | 56,139 | 185.5 | 329.1 | 32,028,463 |
+| vps | octane | ramp500 | vps-small | 3 | 44.5 | 1,166.4 | 2,328.0 | 2,435.6 | 60,123 | 91.6 | 249.3 | 15,783,683 |
+| vps | octane | steady | vps-full | 1 | 50.2 | 36.0 | 60.2 | 66.5 | 0 | 131.4 | 223.1 | - |
+| vps | octane | steady | vps-small | 1 | 50.8 | 4,840.2 | 4,927.0 | 4,948.2 | 9,969 | 91.8 | 229.2 | - |
+| vps | rust | ramp | vps-full | 3 | 1,012.6 | 1,606.0 | 1,725.1 | 1,743.2 | 0 | 121.0 | 280.3 | 359,158,598 |
+| vps | rust | ramp | vps-small | 3 | 562.3 | 2,804.8 | 3,139.6 | 3,234.2 | 0 | 59.8 | 177.9 | 199,441,911 |
+| vps | rust | steady | vps-full | 1 | 50.0 | 5.1 | 9.8 | 11.7 | 0 | 11.5 | 116.0 | - |
+| vps | rust | steady | vps-small | 1 | 50.0 | 7.5 | 16.3 | 18.3 | 0 | 11.7 | 41.3 | - |
+
+[13:51:50] plan finished
+PLAN EXIT 0

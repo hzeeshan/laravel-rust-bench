@@ -1,0 +1,1 @@
+2026/12/02 09:12:15 [error] 5244#5244: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 10.77.1.30, server: _, request: "GET /up HTTP/1.1", upstream: "http://127.0.0.1:8000/up", host: "10.77.1.30"

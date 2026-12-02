@@ -1,0 +1,7 @@
+# builds on bench-app, 4 vCPUs, 2026-12-02T08:13:25Z
+rust_release_build 181.8 s
+rust_binary_bytes 32835104
+php_composer_install 3.6 s
+php_vendor_bytes 28973912
+php_config_route_cache 0.2 s
+php_config_route_cache 0.3 s
