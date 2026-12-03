@@ -46,6 +46,19 @@ FRANKENPHP_SHA256_arm64=6c73e46cd3475098f93d9f1565e1867fe8d034e688c463d0f6d86940
 PHP_VERSION=8.5                # PHP-FPM and the PHP CLI, from packages.sury.org
 MYSQL_SERIES=mysql-8.4-lts     # from repo.mysql.com, like the official MySQL 8.4
 
+# Laravel Go (go.laravel.com v0.1.1, pinned in apps/laravel-go/go.mod and
+# go.sum). The official repo has no Laravel Go app; apps/laravel-go ports
+# laravel-rust. Go from go.dev, sha256 from go.dev/dl/?mode=json (2026-12-03).
+GO_VERSION=1.27.4
+GO_SHA256_amd64=7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840
+GO_SHA256_arm64=3392582988a273a87ab5043ee1b2c9c17a2c3c00580bf9326c47a2e0aaaeac92
+
+# Laravel Rust crate. Empty: the official Cargo.lock as committed (0.1.0, the
+# 2 Dec runs). Set: `cargo update -p laravel-rust --precise` before the build,
+# which changes the official Cargo.lock. 0.1.5 (crates.io, 2026-12-03) carries
+# a performance patch, so the Go runs compare against it.
+RUST_LARAVEL_VERSION=0.1.5
+
 # CPU plan on bench-app (4 vCPUs): the app gets one vCPU and a 4 GiB memory cap,
 # like the official 1 vCPU / 4 GiB container. nginx (gzip, the job Cloud's edge
 # did) gets its own vCPU, and everything else (sshd, journald, the sampler) the
@@ -57,12 +70,14 @@ APP_BOX_MEMORY_MAX=4G
 
 # App settings copied from the official README
 RUST_DB_MAX_CONNECTIONS=20
+GO_DB_MAX_CONNECTIONS=20       # Laravel Go's default is 10; same pool as Rust
 OCTANE_WORKERS=4
 FPM_CHILDREN=8                 # starting point only; bench/matrix.sh calibrates it
 
 # Paths on the servers
 BENCH_DIR=/opt/bench           # this repo
 SRC_DIR=/srv/official          # the official repo at OFFICIAL_COMMIT
+GO_DIR=/srv/laravel-go         # apps/laravel-go, copied and built here
 INFO_DIR=/root/bench-info      # hardware, versions, build times
 SECRETS_DIR=/root/bench-secrets
 RUNS_DIR=/root/bench-runs      # raw output before it is copied to the Mac

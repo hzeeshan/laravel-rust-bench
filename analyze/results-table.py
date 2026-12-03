@@ -135,6 +135,60 @@ for phase, title in (("vps-full", "2. bench-vps as sold: cx23, 2 shared vCPU (In
     out.append(steady_row("Octane + FrankenPHP", load("*-vps-octane-steady-%s-r1" % phase)))
     out.append(steady_row("nginx + PHP-FPM", load("*-vps-fpm-steady-%s-r1" % phase)))
 
+# The Laravel Go follow-up (bench/plan-go.sh). Only shown once its runs exist.
+def go_vs_rust(go_runs, rust_runs):
+    g = med([r["ramp_best_window"]["successful_rps"] for r in go_runs if r.get("ramp_best_window")])
+    r = med([x["ramp_best_window"]["successful_rps"] for x in rust_runs if x.get("ramp_best_window")])
+    if g is None or not r:
+        return ""
+    return "\nGo / Rust: %.1f%% of Rust's requests/s.\n" % (100.0 * g / r)
+
+
+def control_row(label, runs, was):
+    return ramp_row("%s (2 Dec: %s)" % (label, was), runs)
+
+
+if load("*-go-*"):
+    out.append("\n## 4. Laravel Go follow-up: Laravel Go v0.1.1 and Laravel Rust %s\n"
+               % (load("*-rust-*-go-*")[0].get("settings", {}).get("laravel_rust") or "(see settings.json)"))
+    out.append("Same boxes as sections 1 to 3, new servers. The Octane control run checks "
+               "they perform like the 2 Dec ones.\n")
+
+    out.append("\n### bench-app: 1 dedicated vCPU, MySQL on its own box\n")
+    out.append("ramp4k (1 to 4,000 RPS over 20 minutes) for Go and Rust; the official ramp for the control.\n")
+    out.append(RAMP_HEAD)
+    go, rust = load("*-app-go-ramp4k-go-app"), load("*-app-rust-ramp4k-go-app")
+    out.append(ramp_row("Laravel Go", go, "app"))
+    out.append(ramp_row("Laravel Rust", rust, "app"))
+    out.append(control_row("Control: Octane, official ramp", load("*-app-octane-ramp-go-app-control"), "166.9"))
+    out.append(go_vs_rust(go, rust))
+    out.append("Steady 50 RPS for 5 minutes:\n")
+    out.append(STEADY_HEAD)
+    for label, pattern in (("Laravel Go", "*-app-go-steady-go-app"), ("Laravel Rust", "*-app-rust-steady-go-app")):
+        runs = load(pattern)
+        if runs:
+            out.append(steady_row(label, runs))
+
+    for phase, title, was, basis in (
+            ("go-vps-full", "bench-vps as sold: 2 shared vCPU, 4 GB", "90.3", "vps-full"),
+            ("go-vps-small", "bench-vps booted as 1 vCPU / 961 MiB", "44.5", None)):
+        go, rust = load("*-vps-go-ramp-%s-r*" % phase), load("*-vps-rust-ramp-%s-r*" % phase)
+        if not (go or rust):
+            continue
+        out.append("\n### %s\n" % title)
+        out.append("Median of 3 rounds of the official ramp. Control: Octane ramp500, one round.\n")
+        out.append(RAMP_HEAD)
+        out.append(ramp_row("Laravel Go", go, basis))
+        out.append(ramp_row("Laravel Rust", rust, basis))
+        out.append(control_row("Control: Octane, ramp500", load("*-vps-octane-ramp500-%s-control" % phase), was))
+        out.append(go_vs_rust(go, rust))
+        out.append("Steady 50 RPS for 5 minutes:\n")
+        out.append(STEADY_HEAD)
+        for label, v in (("Laravel Go", "go"), ("Laravel Rust", "rust")):
+            runs = load("*-vps-%s-steady-%s-r1" % (v, phase))
+            if runs:
+                out.append(steady_row(label, runs))
+
 out.append("\nRequests per EUR: requests/s held for a 30-day month, divided by: "
            + "; ".join("%s = %s (EUR %.2f)" % (k, v[0], v[1]) for k, v in BASIS.items()) + ".\n")
 

@@ -3,7 +3,7 @@
 # starts one variant behind nginx and checks it answers like the official
 # k6 preflight expects (200, JSON, gzip, Vary). Prints the settings as JSON.
 #
-#   switch.sh <rust|octane|fpm> [options]
+#   switch.sh <rust|go|octane|fpm> [options]
 #     --app-cpus LIST        vCPUs for the app ('' = not pinned)
 #     --proxy-cpus LIST      vCPUs for nginx ('' = not pinned)
 #     --mem SIZE             memory cap for the app, e.g. 4G or infinity
@@ -17,8 +17,8 @@ here=$(cd "$(dirname "$0")" && pwd)
 . "$here/../config.sh"
 . /etc/bench/host.env
 
-variant=${1:?usage: switch.sh <rust|octane|fpm> [options]}; shift
-case "$variant" in rust|octane|fpm) ;; *) echo "unknown variant $variant" >&2; exit 2 ;; esac
+variant=${1:?usage: switch.sh <rust|go|octane|fpm> [options]}; shift
+case "$variant" in rust|go|octane|fpm) ;; *) echo "unknown variant $variant" >&2; exit 2 ;; esac
 
 if [ "$ROLE" = app ]; then
   app_cpus=$APP_BOX_APP_CPUS; proxy_cpus=$APP_BOX_PROXY_CPUS; mem=$APP_BOX_MEMORY_MAX
@@ -39,7 +39,7 @@ while [ $# -gt 0 ]; do
 done
 
 php=php$PHP_VERSION
-systemctl stop bench-rust bench-octane "$php-fpm" nginx 2>/dev/null || true
+systemctl stop bench-rust bench-go bench-octane "$php-fpm" nginx 2>/dev/null || true
 
 # Limits: memory on the slice, vCPUs on each unit (children inherit them)
 mkdir -p /etc/systemd/system/benchapp.slice.d
@@ -49,6 +49,7 @@ dropin() { # unit cpus slice
   printf '[Service]\nSlice=%s\nCPUAffinity=%s\n' "$3" "${2//,/ }" > "/etc/systemd/system/$1.d/50-bench.conf"
 }
 dropin bench-rust.service "$app_cpus" benchapp.slice
+dropin bench-go.service "$app_cpus" benchapp.slice
 dropin bench-octane.service "$app_cpus" benchapp.slice
 dropin "$php-fpm.service" "$app_cpus" benchapp.slice
 dropin nginx.service "$proxy_cpus" benchproxy.slice
@@ -67,7 +68,7 @@ sed -i -E "s/^worker_processes\s+[^;]+;/worker_processes $nginx_workers;/" /etc/
 
 files=$here/../setup/files
 case "$variant" in
-  rust|octane)
+  rust|go|octane)
     if [ "$ae" = strip ]; then ae_line='proxy_set_header Accept-Encoding "";'
     else ae_line='# Accept-Encoding passed to the app'; fi
     sed "s|@ACCEPT_ENCODING@|$ae_line|" "$files/nginx-proxy.conf" > /etc/nginx/sites-enabled/bench.conf ;;
@@ -84,9 +85,11 @@ fi
 
 case "$variant" in
   rust) unit=bench-rust ;;
+  go) unit=bench-go ;;
   octane) unit=bench-octane ;;
   fpm) unit=$php-fpm; "php-fpm$PHP_VERSION" -t 2>/dev/null ;;
 esac
+started=$(date +%s)
 systemctl start "$unit"
 nginx -t -q
 systemctl start nginx
@@ -121,6 +124,14 @@ affinity=$(taskset -pc "$pid" | awk -F': ' '{print $2}')
 if [ -n "$app_cpus" ] && [ "$affinity" != "$app_cpus" ]; then
   echo "$unit runs on vCPUs $affinity, expected $app_cpus" >&2; exit 1
 fi
+# Go sizes GOMAXPROCS from the affinity at start; the app logs it (main.go).
+# It must equal the vCPUs the app may use, or Go runs more threads than vCPUs.
+gomaxprocs=
+if [ "$variant" = go ]; then
+  gomaxprocs=$(journalctl -u "$unit" --since "@$started" --no-pager -o cat | grep -o 'GOMAXPROCS=[0-9]*' | tail -1 | cut -d= -f2)
+  if [ -n "$app_cpus" ]; then want=$(count_cpus "$app_cpus"); else want=$(nproc); fi
+  [ "$gomaxprocs" = "$want" ] || { echo "Go runs with GOMAXPROCS=${gomaxprocs:-unknown}, expected $want" >&2; exit 1; }
+fi
 jq -n \
   --arg variant "$variant" --arg role "$ROLE" --arg origin "$ORIGIN" --arg unit "$unit" \
   --arg app_cpus "$app_cpus" --arg proxy_cpus "$proxy_cpus" --arg mem "$mem" \
@@ -133,10 +144,16 @@ jq -n \
   --arg php "$(cat "$INFO_DIR/php-version.txt" 2>/dev/null)" \
   --arg frankenphp "$(head -1 "$INFO_DIR/frankenphp-version.txt" 2>/dev/null)" \
   --arg rustc "$(tail -1 "$INFO_DIR/rustc-version.txt" 2>/dev/null)" \
+  --arg laravel_rust "$(cat "$INFO_DIR/laravel-rust-version.txt" 2>/dev/null)" \
+  --arg go "$(cat "$INFO_DIR/go-version.txt" 2>/dev/null)" \
+  --arg laravel_go "$(head -1 "$INFO_DIR/laravel-go-version.txt" 2>/dev/null)" \
+  --arg gomaxprocs "$gomaxprocs" \
   '{variant: $variant, role: $role, origin: $origin, unit: $unit,
     app_cpus: $app_cpus, proxy_cpus: $proxy_cpus, memory_max: $mem,
     octane_workers: ($octane_workers | tonumber), fpm_children: ($fpm_children | tonumber),
     accept_encoding: $accept_encoding, nginx_workers: $nginx_workers,
     app_affinity: $app_affinity, app_main_threads_at_start: ($app_threads | tonumber),
     nproc: ($nproc | tonumber), mem_total_kb: ($mem_total_kb | tonumber), kernel_cmdline: $cmdline,
-    official_commit: $official_commit, php: $php, frankenphp: $frankenphp, rustc: $rustc}'
+    official_commit: $official_commit, php: $php, frankenphp: $frankenphp, rustc: $rustc,
+    laravel_rust: $laravel_rust, go: $go, laravel_go: $laravel_go,
+    gomaxprocs: (if $gomaxprocs == "" then null else ($gomaxprocs | tonumber) end)}'

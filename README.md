@@ -8,6 +8,9 @@ The official apps and the official k6 workload are used unchanged. Everything
 that decides a result is pinned in [config.sh](config.sh). The result tables are
 in [results/RESULTS.md](results/RESULTS.md).
 
+A follow-up adds Laravel Go, ported from the official Laravel Rust app: see
+[Laravel Go follow-up](#laravel-go-follow-up).
+
 ## What is compared
 
 | Part | Box | Variants | Question |
@@ -16,6 +19,7 @@ in [results/RESULTS.md](results/RESULTS.md).
 | 2. Real data | same | Rust and PHP ports of a real app's read path | Not built yet, see "Open items" |
 | 3. PHP-FPM | same | nginx + PHP-FPM | What does the usual VPS setup do? |
 | 4. Small VPS | `bench-vps`, everything on one box | all three | What does a EUR 7 VPS serve? And booted as 1 vCPU / 1 GB? |
+| 5. Laravel Go | both boxes | Laravel Go, Laravel Rust 0.1.5, one Octane control per box | How close does Go come to Rust? |
 
 Each run reports, like the official post: the best 10-second window with no
 HTTP failures (ramp), p50, p95 and p99 latency, peak app CPU and memory,
@@ -67,6 +71,31 @@ plain TCP, so it uses TLS whenever MySQL offers it. PDO uses no TLS unless
   `ssl-mode=verify_ca`; PHP: `MYSQL_ATTR_SSL_CA`.
 - bench-vps: MySQL on the same box, both apps on the Unix socket, no TLS.
 
+## Laravel Go follow-up
+
+[Laravel Go](https://laravel.com/go/docs) (`go.laravel.com` v0.1.1, beta) came
+out on 2 December 2026. The official benchmark repo has no Laravel Go app, so
+[apps/laravel-go](apps/laravel-go) ports `laravel-rust` at the official commit:
+the same two routes under `/api/v1`, the same two models, the same queries
+(author eager-loaded, newest first, 50 per page), the same `/up` route and the
+same seed data. Each Go file names the Rust file it ports.
+
+| What | Here | Why |
+|---|---|---|
+| Laravel Rust version | 0.1.5, by `cargo update -p laravel-rust --precise 0.1.5` (`RUST_LARAVEL_VERSION` in config.sh). This changes the official `Cargo.lock`, and only Laravel's own crates in it: the 22 `laravel-rust` crates to 0.1.5, `inertia-laravel-rust` and `laravel-vite-rust` to 0.1.1. `setup/app.sh` saves the diff as `rust-cargo-lock.diff` | 0.1.5 (crates.io, 2026-12-03) carries a performance patch. The 2 Dec runs used 0.1.0, as the official lock pins |
+| Go's MySQL driver | `apps/laravel-go/mysqlpatch`: Laravel Go v0.1.1's driver setup, copied, with two fixes (below) | Without them, Go could not reach MySQL the way the other two apps do |
+| Go to MySQL on bench-vps | Unix socket, named in `DATABASE_URL` (fix 1) | Laravel Go v0.1.1's driver always dials TCP, and Rust and PHP use the socket on this box |
+| Go to MySQL on bench-app | `tls=true`, `SSL_CERT_FILE` set to the throwaway CA, certificate and host name checked (fix 2) | Laravel Go v0.1.1 parses the URL's options before it knows the host, so go-sql-driver takes the TLS server name from its default address, 127.0.0.1. Stock `tls=true` therefore fails against any remote MySQL whose certificate names its real host |
+| Pool size | `DB_MAX_CONNECTIONS=20` | Laravel Go's default is 10. 20 matches Rust |
+| GOMAXPROCS | Not set. `main.go` logs it at start; `switch.sh` refuses to measure unless it equals the app's vCPUs | Go sizes it from the CPU affinity |
+| Build | Go 1.27.4, `go build -o chirper-laravel-go .` | The command in Laravel Go's deployment guide |
+| Migrations | One migration per table, then the seed | Laravel Go's docs ask for one table change per migration on MySQL |
+
+Each Go-phase run carries its phase in its label (`go-app`, `go-vps-full-r1`,
+and so on), so it never mixes with the 2 Dec runs. Each phase ends with one
+Octane control run, to check the new servers perform like the 2 Dec ones before
+the 2 Dec PHP numbers sit next to the new runs.
+
 ## Run it
 
 ```bash
@@ -74,6 +103,7 @@ infra/create.sh                    # prints the plan and price, creates nothing
 CONFIRM=yes infra/create.sh        # creates the servers (costs money)
 bench/provision.sh                 # sets up every server, about 15 minutes
 bench/matrix.sh replicate          # then the other phases, see bench/matrix.sh
+bench/plan-go.sh                   # the Laravel Go follow-up, about 6 hours
 analyze/report.py results/runs     # the table, also in results/report.md
 CONFIRM=yes infra/destroy.sh       # deletes everything with the bench label
 ```
@@ -94,9 +124,10 @@ The same scripts run against Docker containers with systemd, on the same
 private IPs, before any server is paid for:
 
 ```bash
-local/up.sh
-TRANSPORT=docker bench/provision.sh bench-k6 bench-db bench-app
+local/up.sh bench-k6 bench-db bench-app bench-vps
+TRANSPORT=docker bench/provision.sh
 TRANSPORT=docker COOLDOWN=5 bench/run.sh app rust hold --rate 20 --duration 30s
+TRANSPORT=docker COOLDOWN=5 bench/run.sh vps go hold --rate 20 --duration 30s
 local/down.sh
 ```
 
@@ -105,6 +136,7 @@ local/down.sh
 | Path | What |
 |---|---|
 | `config.sh` | Servers, pinned versions and commits, prices |
+| `apps/laravel-go/` | The Laravel Go port of the official `laravel-rust` app |
 | `infra/` | Create and delete the Hetzner resources |
 | `setup/` | Server setup per role; nginx and FPM templates in `setup/files/` |
 | `bench/` | `provision.sh`, `run.sh` (one run), `matrix.sh` (the plan), `switch.sh`, `sample.sh`, `k6-run.sh` |
