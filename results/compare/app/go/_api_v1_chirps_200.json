@@ -1,0 +1,13 @@
+{
+  "author": {
+    "created_at": "2026-01-01T00:00:00Z",
+    "id": 10,
+    "updated_at": "2026-01-01T00:00:00Z",
+    "username": "author10"
+  },
+  "author_id": 10,
+  "created_at": "2026-01-01T00:00:00Z",
+  "id": 200,
+  "text": "Chirp 200",
+  "updated_at": "2026-01-01T00:00:00Z"
+}

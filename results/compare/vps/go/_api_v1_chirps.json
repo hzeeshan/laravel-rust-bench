@@ -1,0 +1,703 @@
+{
+  "current_page": 1,
+  "data": [
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 10,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author10"
+      },
+      "author_id": 10,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 200,
+      "text": "Chirp 200",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 9,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author9"
+      },
+      "author_id": 9,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 199,
+      "text": "Chirp 199",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 8,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author8"
+      },
+      "author_id": 8,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 198,
+      "text": "Chirp 198",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 7,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author7"
+      },
+      "author_id": 7,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 197,
+      "text": "Chirp 197",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 6,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author6"
+      },
+      "author_id": 6,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 196,
+      "text": "Chirp 196",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 5,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author5"
+      },
+      "author_id": 5,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 195,
+      "text": "Chirp 195",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 4,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author4"
+      },
+      "author_id": 4,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 194,
+      "text": "Chirp 194",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 3,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author3"
+      },
+      "author_id": 3,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 193,
+      "text": "Chirp 193",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 2,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author2"
+      },
+      "author_id": 2,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 192,
+      "text": "Chirp 192",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 1,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author1"
+      },
+      "author_id": 1,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 191,
+      "text": "Chirp 191",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 10,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author10"
+      },
+      "author_id": 10,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 190,
+      "text": "Chirp 190",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 9,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author9"
+      },
+      "author_id": 9,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 189,
+      "text": "Chirp 189",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 8,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author8"
+      },
+      "author_id": 8,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 188,
+      "text": "Chirp 188",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 7,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author7"
+      },
+      "author_id": 7,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 187,
+      "text": "Chirp 187",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 6,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author6"
+      },
+      "author_id": 6,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 186,
+      "text": "Chirp 186",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 5,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author5"
+      },
+      "author_id": 5,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 185,
+      "text": "Chirp 185",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 4,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author4"
+      },
+      "author_id": 4,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 184,
+      "text": "Chirp 184",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 3,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author3"
+      },
+      "author_id": 3,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 183,
+      "text": "Chirp 183",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 2,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author2"
+      },
+      "author_id": 2,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 182,
+      "text": "Chirp 182",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 1,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author1"
+      },
+      "author_id": 1,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 181,
+      "text": "Chirp 181",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 10,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author10"
+      },
+      "author_id": 10,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 180,
+      "text": "Chirp 180",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 9,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author9"
+      },
+      "author_id": 9,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 179,
+      "text": "Chirp 179",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 8,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author8"
+      },
+      "author_id": 8,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 178,
+      "text": "Chirp 178",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 7,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author7"
+      },
+      "author_id": 7,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 177,
+      "text": "Chirp 177",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 6,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author6"
+      },
+      "author_id": 6,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 176,
+      "text": "Chirp 176",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 5,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author5"
+      },
+      "author_id": 5,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 175,
+      "text": "Chirp 175",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 4,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author4"
+      },
+      "author_id": 4,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 174,
+      "text": "Chirp 174",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 3,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author3"
+      },
+      "author_id": 3,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 173,
+      "text": "Chirp 173",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 2,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author2"
+      },
+      "author_id": 2,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 172,
+      "text": "Chirp 172",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 1,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author1"
+      },
+      "author_id": 1,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 171,
+      "text": "Chirp 171",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 10,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author10"
+      },
+      "author_id": 10,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 170,
+      "text": "Chirp 170",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 9,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author9"
+      },
+      "author_id": 9,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 169,
+      "text": "Chirp 169",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 8,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author8"
+      },
+      "author_id": 8,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 168,
+      "text": "Chirp 168",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 7,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author7"
+      },
+      "author_id": 7,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 167,
+      "text": "Chirp 167",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 6,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author6"
+      },
+      "author_id": 6,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 166,
+      "text": "Chirp 166",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 5,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author5"
+      },
+      "author_id": 5,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 165,
+      "text": "Chirp 165",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 4,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author4"
+      },
+      "author_id": 4,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 164,
+      "text": "Chirp 164",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 3,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author3"
+      },
+      "author_id": 3,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 163,
+      "text": "Chirp 163",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 2,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author2"
+      },
+      "author_id": 2,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 162,
+      "text": "Chirp 162",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 1,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author1"
+      },
+      "author_id": 1,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 161,
+      "text": "Chirp 161",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 10,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author10"
+      },
+      "author_id": 10,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 160,
+      "text": "Chirp 160",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 9,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author9"
+      },
+      "author_id": 9,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 159,
+      "text": "Chirp 159",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 8,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author8"
+      },
+      "author_id": 8,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 158,
+      "text": "Chirp 158",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 7,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author7"
+      },
+      "author_id": 7,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 157,
+      "text": "Chirp 157",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 6,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author6"
+      },
+      "author_id": 6,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 156,
+      "text": "Chirp 156",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 5,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author5"
+      },
+      "author_id": 5,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 155,
+      "text": "Chirp 155",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 4,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author4"
+      },
+      "author_id": 4,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 154,
+      "text": "Chirp 154",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 3,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author3"
+      },
+      "author_id": 3,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 153,
+      "text": "Chirp 153",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 2,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author2"
+      },
+      "author_id": 2,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 152,
+      "text": "Chirp 152",
+      "updated_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "author": {
+        "created_at": "2026-01-01T00:00:00Z",
+        "id": 1,
+        "updated_at": "2026-01-01T00:00:00Z",
+        "username": "author1"
+      },
+      "author_id": 1,
+      "created_at": "2026-01-01T00:00:00Z",
+      "id": 151,
+      "text": "Chirp 151",
+      "updated_at": "2026-01-01T00:00:00Z"
+    }
+  ],
+  "first_page_url": "http://10.77.1.40/api/v1/chirps?page=1",
+  "from": 1,
+  "last_page": 4,
+  "last_page_url": "http://10.77.1.40/api/v1/chirps?page=4",
+  "links": [
+    {
+      "active": false,
+      "label": "&laquo; Previous",
+      "page": null,
+      "url": null
+    },
+    {
+      "active": true,
+      "label": "1",
+      "page": 1,
+      "url": "http://10.77.1.40/api/v1/chirps?page=1"
+    },
+    {
+      "active": false,
+      "label": "2",
+      "page": 2,
+      "url": "http://10.77.1.40/api/v1/chirps?page=2"
+    },
+    {
+      "active": false,
+      "label": "3",
+      "page": 3,
+      "url": "http://10.77.1.40/api/v1/chirps?page=3"
+    },
+    {
+      "active": false,
+      "label": "4",
+      "page": 4,
+      "url": "http://10.77.1.40/api/v1/chirps?page=4"
+    },
+    {
+      "active": false,
+      "label": "Next &raquo;",
+      "page": 2,
+      "url": "http://10.77.1.40/api/v1/chirps?page=2"
+    }
+  ],
+  "next_page_url": "http://10.77.1.40/api/v1/chirps?page=2",
+  "path": "http://10.77.1.40/api/v1/chirps",
+  "per_page": 50,
+  "prev_page_url": null,
+  "to": 50,
+  "total": 200
+}

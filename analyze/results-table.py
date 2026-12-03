@@ -145,14 +145,16 @@ def go_vs_rust(go_runs, rust_runs):
 
 
 def control_row(label, runs, was):
-    return ramp_row("%s (2 Dec: %s)" % (label, was), runs)
+    rps = med([r["ramp_best_window"]["successful_rps"] for r in runs if r.get("ramp_best_window")])
+    rel = "; this run %.1f%% of it" % (100.0 * rps / float(was)) if rps else ""
+    return ramp_row("%s (2 Dec: %s%s)" % (label, was, rel), runs)
 
 
 if load("*-go-*"):
     out.append("\n## 4. Laravel Go follow-up: Laravel Go v0.1.1 and Laravel Rust %s\n"
                % (load("*-rust-*-go-*")[0].get("settings", {}).get("laravel_rust") or "(see settings.json)"))
-    out.append("Same boxes as sections 1 to 3, new servers. The Octane control run checks "
-               "they perform like the 2 Dec ones.\n")
+    out.append("Same box types as sections 1 to 3, new servers. The Octane control run shows "
+               "how these servers compare with the 2 Dec ones: see the README.\n")
 
     out.append("\n### bench-app: 1 dedicated vCPU, MySQL on its own box\n")
     out.append("ramp4k (1 to 4,000 RPS over 20 minutes) for Go and Rust; the official ramp for the control.\n")
@@ -176,7 +178,10 @@ if load("*-go-*"):
         if not (go or rust):
             continue
         out.append("\n### %s\n" % title)
-        out.append("Median of 3 rounds of the official ramp. Control: Octane ramp500, one round.\n")
+        counts = sorted({len(go), len(rust)})
+        rounds = ("%d rounds" % counts[0] if len(counts) == 1
+                  else "the rounds run (Go %d, Rust %d)" % (len(go), len(rust)))
+        out.append("Median of %s of the official ramp. Control: Octane ramp500, one round.\n" % rounds)
         out.append(RAMP_HEAD)
         out.append(ramp_row("Laravel Go", go, basis))
         out.append(ramp_row("Laravel Rust", rust, basis))

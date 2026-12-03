@@ -1,0 +1,144 @@
+{
+  "run": "20261203T103052Z-app-octane-ramp-go-app-control",
+  "profile": "ramp",
+  "settings": {
+    "variant": "octane",
+    "role": "app",
+    "origin": "http://10.77.1.30",
+    "unit": "bench-octane",
+    "app_cpus": "0",
+    "proxy_cpus": "2",
+    "memory_max": "4G",
+    "octane_workers": 4,
+    "fpm_children": 8,
+    "accept_encoding": "strip",
+    "nginx_workers": "1",
+    "app_affinity": "0",
+    "app_main_threads_at_start": 1,
+    "nproc": 2,
+    "mem_total_kb": 15985072,
+    "kernel_cmdline": "BOOT_IMAGE=/boot/vmlinuz-6.8.0-151-generic root=UUID=1d032df2-72f0-4a5c-b481-3cfcf7feab57 ro consoleblank=0 systemd.show_status=true console=tty1 console=ttyS0",
+    "official_commit": "c506879610e97635bfc5c197125fce49c95023a2",
+    "php": "PHP 8.5.13 (cli) (built: Nov 20 2026 15:01:58) (NTS)",
+    "frankenphp": "FrankenPHP v1.13.6 PHP 8.5.13 Caddy v2.11.9 h1:bhZtcRKQOq0fuLvEgCdPYvUxXyGn9kzjG4lh2332DTE=",
+    "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+    "laravel_rust": "0.1.5",
+    "go": "go version go1.27.4 linux/amd64",
+    "laravel_go": "go.laravel.com v0.1.1",
+    "gomaxprocs": null
+  },
+  "start_utc": "2026-12-03T10:30:59.320Z",
+  "end_utc": "2026-12-03T10:51:05.061Z",
+  "k6_exit_code": "0",
+  "app_restarts": "0",
+  "oom_kills": 0,
+  "oom_killed": [],
+  "full_windows": 120,
+  "totals": {
+    "successful_requests": 12381,
+    "http_failures": 319277,
+    "http_5xx": 0,
+    "timeouts_1050": 319277,
+    "error_codes": {
+      "1050": 319277
+    },
+    "status_counts": {
+      "200": 12381,
+      "0": 319277
+    },
+    "checks": 663316,
+    "failed_checks": 638554,
+    "dropped_iterations": 868938
+  },
+  "latency_ms_successful_whole_run": {
+    "p50": 533.313455,
+    "p95": 4998.611073,
+    "p99": 5000.3299,
+    "n": 12381
+  },
+  "ramp_best_window": {
+    "window": 8,
+    "offset_s": 80.0,
+    "successful_rps": 127.2,
+    "http_failures": 0,
+    "failed_checks": 0,
+    "dropped_iterations": 0,
+    "latency_ms": {
+      "p50": 418.3327395,
+      "p95": 966.7172807000001,
+      "p99": 1045.10665504,
+      "n": 1272
+    },
+    "offered_rps_at_window": 142.59583333333333
+  },
+  "ramp_first_failing_window": {
+    "window": 11,
+    "offset_s": 110.0,
+    "successful_rps": 87.1,
+    "http_failures": 533,
+    "failed_checks": 1066,
+    "dropped_iterations": 260.0,
+    "latency_ms": {
+      "p50": 4799.1808055,
+      "p95": 5000.9290533,
+      "p99": 5001.08866443,
+      "n": 1404
+    },
+    "offered_rps_at_window": 192.57083333333333
+  },
+  "resources": {
+    "db": {
+      "mysql": {
+        "cpu_pct_of_one_vcpu_peak_1s": 8.9,
+        "cpu_pct_of_one_vcpu_peak_10s": 8.1,
+        "cpu_pct_of_one_vcpu_mean": 6.3,
+        "mem_mib_peak": 525.6,
+        "anon_mib_peak": 476.1,
+        "samples": 1205
+      },
+      "_machine": {
+        "cpu_pct_of_all_vcpus_peak_1s": 6.9,
+        "cpu_pct_of_all_vcpus_mean": 3.3,
+        "mem_available_mib_min": 6896.7
+      }
+    },
+    "loadgen": {
+      "k6": {
+        "cpu_pct_of_one_vcpu_peak_1s": 82.2,
+        "cpu_pct_of_one_vcpu_peak_10s": 38.1,
+        "cpu_pct_of_one_vcpu_mean": 25.7,
+        "mem_mib_peak": 789.5,
+        "anon_mib_peak": 720.4,
+        "samples": 1202
+      },
+      "_machine": {
+        "cpu_pct_of_all_vcpus_peak_1s": 41.9,
+        "cpu_pct_of_all_vcpus_mean": 13.2,
+        "mem_available_mib_min": 6633.4
+      }
+    },
+    "target": {
+      "app": {
+        "cpu_pct_of_one_vcpu_peak_1s": 100.1,
+        "cpu_pct_of_one_vcpu_peak_10s": 99.9,
+        "cpu_pct_of_one_vcpu_mean": 96.4,
+        "mem_mib_peak": 351.4,
+        "anon_mib_peak": 197.5,
+        "samples": 1204
+      },
+      "proxy": {
+        "cpu_pct_of_one_vcpu_peak_1s": 5.8,
+        "cpu_pct_of_one_vcpu_peak_10s": 3.4,
+        "cpu_pct_of_one_vcpu_mean": 2.8,
+        "mem_mib_peak": 31.9,
+        "anon_mib_peak": 22.7,
+        "samples": 1204
+      },
+      "_machine": {
+        "cpu_pct_of_all_vcpus_peak_1s": 30.5,
+        "cpu_pct_of_all_vcpus_mean": 25.5,
+        "mem_available_mib_min": 14904.5
+      }
+    }
+  }
+}

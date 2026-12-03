@@ -1,0 +1,52 @@
+{
+  "current_page": 5,
+  "data": [],
+  "first_page_url": "http://10.77.1.40/api/v1/chirps?page=1",
+  "from": null,
+  "last_page": 4,
+  "last_page_url": "http://10.77.1.40/api/v1/chirps?page=4",
+  "links": [
+    {
+      "active": false,
+      "label": "&laquo; Previous",
+      "page": 4,
+      "url": "http://10.77.1.40/api/v1/chirps?page=4"
+    },
+    {
+      "active": false,
+      "label": "1",
+      "page": 1,
+      "url": "http://10.77.1.40/api/v1/chirps?page=1"
+    },
+    {
+      "active": false,
+      "label": "2",
+      "page": 2,
+      "url": "http://10.77.1.40/api/v1/chirps?page=2"
+    },
+    {
+      "active": false,
+      "label": "3",
+      "page": 3,
+      "url": "http://10.77.1.40/api/v1/chirps?page=3"
+    },
+    {
+      "active": false,
+      "label": "4",
+      "page": 4,
+      "url": "http://10.77.1.40/api/v1/chirps?page=4"
+    },
+    {
+      "active": false,
+      "label": "Next &raquo;",
+      "page": null,
+      "url": null
+    }
+  ],
+  "next_page_url": null,
+  "path": "http://10.77.1.40/api/v1/chirps",
+  "per_page": 50,
+  "prev_page_url": "http://10.77.1.40/api/v1/chirps?page=4",
+  "to": null,
+  "total": 200
+}

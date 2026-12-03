@@ -1,0 +1,2 @@
+/usr/sbin/mysqld  Ver 8.4.13 for Linux on x86_64 (MySQL Community Server - GPL)
+8.4.13	134217728	1000

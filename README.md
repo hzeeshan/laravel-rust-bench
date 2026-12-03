@@ -96,6 +96,21 @@ and so on), so it never mixes with the 2 Dec runs. Each phase ends with one
 Octane control run, to check the new servers perform like the 2 Dec ones before
 the 2 Dec PHP numbers sit next to the new runs.
 
+### What the controls showed
+
+The new servers did not perform like the 2 Dec ones, so the 2 Dec PHP numbers
+do not sit next to these runs. Compare Go and Rust with each other, and PHP
+through each phase's own control run.
+
+| Box | Octane control | 2 Dec | Likely cause |
+|---|---|---|---|
+| bench-app | 127.2 RPS | 166.9 RPS | At the same load, Octane used 7.6 to 8.1 ms of CPU per request, against 6.0 to 7.0 ms on 2 Dec. Same CPU model and kernel, so a slower host |
+| bench-vps as sold | 112.2 RPS | 90.3 RPS | BogoMIPS 4589, against 4190 on 2 Dec: a faster host |
+| bench-vps, 1 vCPU / 1 GB | 50.4 RPS | 44.5 RPS | The same faster host |
+
+go-vps-small ran two rounds per runtime, not three, to finish within the time
+available. Each runtime's two rounds agree within 2%.
+
 ## Run it
 
 ```bash

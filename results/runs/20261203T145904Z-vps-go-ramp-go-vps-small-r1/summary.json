@@ -1,0 +1,137 @@
+{
+  "run": "20261203T145904Z-vps-go-ramp-go-vps-small-r1",
+  "profile": "ramp",
+  "settings": {
+    "variant": "go",
+    "role": "vps",
+    "origin": "http://10.77.1.40",
+    "unit": "bench-go",
+    "app_cpus": "",
+    "proxy_cpus": "",
+    "memory_max": "infinity",
+    "octane_workers": 4,
+    "fpm_children": 8,
+    "accept_encoding": "strip",
+    "nginx_workers": "auto",
+    "app_affinity": "0",
+    "app_main_threads_at_start": 6,
+    "nproc": 1,
+    "mem_total_kb": 984276,
+    "kernel_cmdline": "BOOT_IMAGE=/boot/vmlinuz-6.8.0-151-generic root=UUID=1d032df2-72f0-4a5c-b481-3cfcf7feab57 ro consoleblank=0 systemd.show_status=true console=tty1 console=ttyS0 maxcpus=1 mem=1G",
+    "official_commit": "c506879610e97635bfc5c197125fce49c95023a2",
+    "php": "PHP 8.5.13 (cli) (built: Nov 20 2026 15:01:58) (NTS)",
+    "frankenphp": "FrankenPHP v1.13.6 PHP 8.5.13 Caddy v2.11.9 h1:bhZtcRKQOq0fuLvEgCdPYvUxXyGn9kzjG4lh2332DTE=",
+    "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+    "laravel_rust": "0.1.5",
+    "go": "go version go1.27.4 linux/amd64",
+    "laravel_go": "go.laravel.com v0.1.1",
+    "gomaxprocs": 1
+  },
+  "start_utc": "2026-12-03T14:59:36.068Z",
+  "end_utc": "2026-12-03T15:19:39.309Z",
+  "k6_exit_code": "0",
+  "app_restarts": "0",
+  "oom_kills": 0,
+  "oom_killed": [],
+  "full_windows": 120,
+  "totals": {
+    "successful_requests": 478864,
+    "http_failures": 67023,
+    "http_5xx": 0,
+    "timeouts_1050": 67023,
+    "error_codes": {
+      "1050": 67023
+    },
+    "status_counts": {
+      "200": 478864,
+      "0": 67023
+    },
+    "checks": 1091774,
+    "failed_checks": 134046,
+    "dropped_iterations": 654708
+  },
+  "latency_ms_successful_whole_run": {
+    "p50": 2001.6545875,
+    "p95": 4475.862470499999,
+    "p99": 4885.42983137,
+    "n": 478864
+  },
+  "ramp_best_window": {
+    "window": 30,
+    "offset_s": 300.0,
+    "successful_rps": 510.9,
+    "http_failures": 0,
+    "failed_checks": 0,
+    "dropped_iterations": 0,
+    "latency_ms": {
+      "p50": 61.003004,
+      "p95": 246.0108118,
+      "p99": 359.56868984000005,
+      "n": 5109
+    },
+    "offered_rps_at_window": 509.07916666666665
+  },
+  "ramp_first_failing_window": {
+    "window": 32,
+    "offset_s": 320.0,
+    "successful_rps": 409.1,
+    "http_failures": 25,
+    "failed_checks": 50,
+    "dropped_iterations": 663.0,
+    "latency_ms": {
+      "p50": 1202.5384549999999,
+      "p95": 3265.386463,
+      "p99": 4431.638194299991,
+      "n": 4116
+    },
+    "offered_rps_at_window": 542.3958333333334
+  },
+  "resources": {
+    "loadgen": {
+      "k6": {
+        "cpu_pct_of_one_vcpu_peak_1s": 121.2,
+        "cpu_pct_of_one_vcpu_peak_10s": 71.5,
+        "cpu_pct_of_one_vcpu_mean": 52.3,
+        "mem_mib_peak": 1111.3,
+        "anon_mib_peak": 1004.8,
+        "samples": 1199
+      },
+      "_machine": {
+        "cpu_pct_of_all_vcpus_peak_1s": 61.4,
+        "cpu_pct_of_all_vcpus_mean": 26.4,
+        "mem_available_mib_min": 6332.9
+      }
+    },
+    "target": {
+      "app": {
+        "cpu_pct_of_one_vcpu_peak_1s": 58.5,
+        "cpu_pct_of_one_vcpu_peak_10s": 53.4,
+        "cpu_pct_of_one_vcpu_mean": 47.8,
+        "mem_mib_peak": 174.1,
+        "anon_mib_peak": 156.0,
+        "samples": 1187
+      },
+      "mysql": {
+        "cpu_pct_of_one_vcpu_peak_1s": 39.3,
+        "cpu_pct_of_one_vcpu_peak_10s": 36.8,
+        "cpu_pct_of_one_vcpu_mean": 32.0,
+        "mem_mib_peak": 510.4,
+        "anon_mib_peak": 463.4,
+        "samples": 1187
+      },
+      "proxy": {
+        "cpu_pct_of_one_vcpu_peak_1s": 13.6,
+        "cpu_pct_of_one_vcpu_peak_10s": 11.7,
+        "cpu_pct_of_one_vcpu_mean": 9.9,
+        "mem_mib_peak": 31.3,
+        "anon_mib_peak": 22.6,
+        "samples": 1187
+      },
+      "_machine": {
+        "cpu_pct_of_all_vcpus_peak_1s": 100.0,
+        "cpu_pct_of_all_vcpus_mean": 90.7,
+        "mem_available_mib_min": 48.5
+      }
+    }
+  }
+}
