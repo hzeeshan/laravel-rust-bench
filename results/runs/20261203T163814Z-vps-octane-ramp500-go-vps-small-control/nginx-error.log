@@ -1,0 +1,2 @@
+2026/12/03 16:38:16 [error] 9503#9503: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 10.77.1.40, server: _, request: "GET /up HTTP/1.1", upstream: "http://127.0.0.1:8000/up", host: "10.77.1.40"
+2026/12/03 16:38:17 [error] 9503#9503: *3 connect() failed (111: Connection refused) while connecting to upstream, client: 10.77.1.40, server: _, request: "GET /up HTTP/1.1", upstream: "http://127.0.0.1:8000/up", host: "10.77.1.40"

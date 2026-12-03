@@ -67,5 +67,67 @@ Steady 50 RPS for 5 minutes:
 | Octane + FrankenPHP | 16.6 | 66.7% | 4,995 | 90.9 | 91.8 | 109.5 | 229.2 |
 | nginx + PHP-FPM | 1.2 | 97.6% | 4,759 | 89.7 | 91.0 | 24.0 | 151.7 |
 
+## 4. Laravel Go follow-up: Laravel Go v0.1.1 and Laravel Rust 0.1.5
+
+Same box types as sections 1 to 3, new servers. The Octane control run shows how these servers compare with the 2 Dec ones: see the README.
+
+
+### bench-app: 1 dedicated vCPU, MySQL on its own box
+
+ramp4k (1 to 4,000 RPS over 20 minutes) for Go and Rust; the official ramp for the control.
+
+| Variant | Requests/s | Rounds | p95 ms at that point | App CPU peak % | OOM kills | Requests per EUR per month |
+|---|---|---|---|---|---|---|
+| Laravel Go | 2,013.6 |  | 1,479 | 100 |  | 234 M |
+| Laravel Rust | 2,829.5 |  | 793 | 82 |  | 329 M |
+| Control: Octane, official ramp (2 Dec: 166.9; this run 76.2% of it) | 127.2 |  | 967 | 100 |  |  |
+
+Go / Rust: 71.2% of Rust's requests/s.
+
+Steady 50 RPS for 5 minutes:
+
+| Variant | Served/s (of 50) | Failed | p95 ms | App CPU mean % | App CPU peak % | App's own MiB | MiB incl. file cache |
+|---|---|---|---|---|---|---|---|
+| Laravel Go | 50.0 | 0.0% | 3 | 3.8 | 3.9 | 8.1 | 50.0 |
+| Laravel Rust | 50.0 | 0.0% | 3 | 2.2 | 2.3 | 6.6 | 48.2 |
+
+### bench-vps as sold: 2 shared vCPU, 4 GB
+
+Median of 3 rounds of the official ramp. Control: Octane ramp500, one round.
+
+| Variant | Requests/s | Rounds | p95 ms at that point | App CPU peak % | OOM kills | Requests per EUR per month |
+|---|---|---|---|---|---|---|
+| Laravel Go | 1,099.8 | 1,079.5 / 1,099.8 / 1,111.7 | 1,524 | 109 |  | 390 M |
+| Laravel Rust | 1,477.2 | 1,475.2 / 1,477.9 / 1,477.2 | 1,136 | 108 |  | 524 M |
+| Control: Octane, ramp500 (2 Dec: 90.3; this run 124.3% of it) | 112.2 |  | 2,673 | 183 |  |  |
+
+Go / Rust: 74.5% of Rust's requests/s.
+
+Steady 50 RPS for 5 minutes:
+
+| Variant | Served/s (of 50) | Failed | p95 ms | App CPU mean % | App CPU peak % | App's own MiB | MiB incl. file cache |
+|---|---|---|---|---|---|---|---|
+| Laravel Go | 50.0 | 0.0% | 10 | 13.0 | 13.9 | 8.5 | 49.4 |
+| Laravel Rust | 50.0 | 0.0% | 7 | 7.0 | 7.7 | 7.3 | 48.2 |
+
+### bench-vps booted as 1 vCPU / 961 MiB
+
+Median of 2 rounds of the official ramp. Control: Octane ramp500, one round.
+
+| Variant | Requests/s | Rounds | p95 ms at that point | App CPU peak % | OOM kills | Requests per EUR per month |
+|---|---|---|---|---|---|---|
+| Laravel Go | 510.1 | 510.9 / 509.3 | 1,209 | 54 |  |  |
+| Laravel Rust | 772.8 | 779.3 / 766.2 | 2,216 | 53 |  |  |
+| Control: Octane, ramp500 (2 Dec: 44.5; this run 113.3% of it) | 50.4 |  | 4,488 | 91 |  |  |
+
+Go / Rust: 66.0% of Rust's requests/s.
+
+Steady 50 RPS for 5 minutes:
+
+| Variant | Served/s (of 50) | Failed | p95 ms | App CPU mean % | App CPU peak % | App's own MiB | MiB incl. file cache |
+|---|---|---|---|---|---|---|---|
+| Laravel Go | 50.0 | 0.0% | 15 | 10.7 | 11.3 | 7.8 | 33.6 |
+| Laravel Rust | 50.0 | 0.0% | 11 | 6.5 | 7.1 | 6.6 | 45.4 |
+
 Requests per EUR: requests/s held for a 30-day month, divided by: app = one dedicated vCPU (a quarter of a ccx23) (EUR 22.26); vps-full = cx23 plus IPv4 (EUR 7.31).
 

@@ -1,0 +1,8 @@
+# builds on bench-vps, 2 vCPUs, 2026-12-03T09:21:16Z
+rust_release_build 468.5 s
+rust_binary_bytes 28005560
+go_build 97.4 s
+go_binary_bytes 46648961
+php_composer_install 5.8 s
+php_vendor_bytes 28973912
+php_config_route_cache 0.5 s
