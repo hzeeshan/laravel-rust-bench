@@ -13,3 +13,6 @@ results/servers-final/*/bench-runs/
 results/servers-final/*/rec/
 # htop frame dumps and test recordings; the GIFs and stills are kept
 results/recordings/*/
+
+# Go build output, if built locally
+apps/laravel-go/chirper-laravel-go

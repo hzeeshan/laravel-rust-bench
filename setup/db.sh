@@ -78,10 +78,12 @@ systemctl enable mysql >/dev/null 2>&1
 mysql -uroot <<SQL
 CREATE DATABASE IF NOT EXISTS chirper_rust;
 CREATE DATABASE IF NOT EXISTS chirper_php;
+CREATE DATABASE IF NOT EXISTS chirper_go;
 CREATE USER IF NOT EXISTS 'bench'@'$client' IDENTIFIED BY '$pw';
 ALTER USER 'bench'@'$client' IDENTIFIED BY '$pw';
 GRANT ALL PRIVILEGES ON chirper_rust.* TO 'bench'@'$client';
 GRANT ALL PRIVILEGES ON chirper_php.* TO 'bench'@'$client';
+GRANT ALL PRIVILEGES ON chirper_go.* TO 'bench'@'$client';
 FLUSH PRIVILEGES;
 SQL
 

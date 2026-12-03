@@ -6,14 +6,14 @@
 #   4. stop the samplers, collect logs, copy everything to results/runs/<id>/
 #   5. summarise it (analyze/analyze.py)
 #
-#   bench/run.sh <app|vps> <rust|octane|fpm> <ramp|steady|hold|ramp500|ramp4k> \
+#   bench/run.sh <app|vps> <rust|go|octane|fpm> <ramp|steady|hold|ramp500|ramp4k> \
 #       [--label NAME] [--rate N] [--duration 3m] [-- switch.sh options]
 #
 # Example: bench/run.sh app fpm hold --rate 100 --label c16 -- --fpm-children 16
 set -euo pipefail
 . "$(dirname "$0")/../lib.sh"
 
-[ $# -ge 3 ] || die "usage: bench/run.sh <app|vps> <rust|octane|fpm> <profile> [--label L] [--rate N] [--duration D] [-- switch options]"
+[ $# -ge 3 ] || die "usage: bench/run.sh <app|vps> <rust|go|octane|fpm> <profile> [--label L] [--rate N] [--duration D] [-- switch options]"
 role=$1; variant=$2; profile=$3; shift 3
 label=; k6_args=(); switch_opts=()
 while [ $# -gt 0 ]; do

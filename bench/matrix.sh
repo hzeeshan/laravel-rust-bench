@@ -10,6 +10,15 @@
 #   bench/matrix.sh vps-full       bench-vps as sold (2 shared vCPU, 4 GB)           ~1.5-2.5 h
 #   bench/matrix.sh vps-small      bench-vps booted as 1 vCPU / 1 GB                 ~1.5-2.5 h
 #
+# The Laravel Go follow-up (bench/plan-go.sh runs all three). Rust is the
+# crate version in RUST_LARAVEL_VERSION. Every run is labelled with its phase,
+# so none mixes with the 2 Dec runs above. Each phase ends with one Octane
+# control run: it must land near the 2 Dec result on that box, or the 2 Dec
+# PHP numbers cannot sit next to the new runs.
+#   bench/matrix.sh go-app         Go and Rust on ramp4k and steady, bench-app      ~75 min
+#   bench/matrix.sh go-vps-full    Go and Rust, 3 ramps each, bench-vps as sold     ~2.5 h
+#   bench/matrix.sh go-vps-small   the same, bench-vps booted as 1 vCPU / 1 GB      ~2.5 h
+#
 # Time savers, each one leaves the result unchanged:
 # - PHP ramps use ramp500: the official slope (100 RPS more each minute)
 #   stopped at 500 RPS after 5 minutes. Until then the offered load is the
@@ -86,6 +95,30 @@ vps_phase() { # phase-name
   run vps fpm steady --label "$phase-r1" -- --fpm-children "$fpm_c"
 }
 
+# Go and Rust: three rounds of the official ramp, the order flipped each
+# round so slow drift on a shared host hits both. A runtime that holds the
+# 2,000 RPS cap skips its later rounds. Then the steady test once each, and
+# the Octane control (ramp500, as on 2 Dec).
+go_vps_phase() { # phase-name
+  local phase=$1 round v best go_capped=0 rust_capped=0 order
+  for round in 1 2 3; do
+    if [ "$round" = 2 ]; then order="rust go"; else order="go rust"; fi
+    for v in $order; do
+      if [ "$v" = go ] && [ "$go_capped" = 1 ]; then continue; fi
+      if [ "$v" = rust ] && [ "$rust_capped" = 1 ]; then continue; fi
+      run vps "$v" ramp --label "$phase-r$round"
+      best=$(best_rps vps "$v" ramp "$phase-r$round")
+      if at_least "$best" 1950; then
+        log "$v held $best RPS, the official ramp's cap: no more $v rounds in $phase"
+        if [ "$v" = go ]; then go_capped=1; else rust_capped=1; fi
+      fi
+    done
+  done
+  run vps go steady --label "$phase-r1"
+  run vps rust steady --label "$phase-r1"
+  run vps octane ramp500 --label "$phase-control"
+}
+
 phase=${1:?phase}
 case "$phase" in
   replicate)
@@ -120,6 +153,23 @@ case "$phase" in
   vps-small)
     boot_vps "1 1G"
     vps_phase vps-small
+    ;;
+  go-app)
+    # ramp4k: Rust held the official ramp's 2,000 RPS cap on this box on 2 Dec.
+    # The control is the official Octane ramp (2 Dec: 166.9 RPS).
+    run app go ramp4k --label go-app
+    run app rust ramp4k --label go-app
+    run app go steady --label go-app
+    run app rust steady --label go-app
+    run app octane ramp --label go-app-control
+    ;;
+  go-vps-full)
+    boot_vps off
+    go_vps_phase go-vps-full
+    ;;
+  go-vps-small)
+    boot_vps "1 1G"
+    go_vps_phase go-vps-small
     ;;
   *) die "unknown phase $phase" ;;
 esac
