@@ -74,11 +74,19 @@ plain TCP, so it uses TLS whenever MySQL offers it. PDO uses no TLS unless
 ## Laravel Go follow-up
 
 [Laravel Go](https://laravel.com/go/docs) (`go.laravel.com` v0.1.1, beta) came
-out on 2 December 2026. The official benchmark repo has no Laravel Go app, so
-[apps/laravel-go](apps/laravel-go) ports `laravel-rust` at the official commit:
+out on 2 December 2026. When these runs started, the official benchmark repo had
+no Laravel Go app, so [apps/laravel-go](apps/laravel-go) ports `laravel-rust` at
+the official commit:
 the same two routes under `/api/v1`, the same two models, the same queries
 (author eager-loaded, newest first, 50 per page), the same `/up` route and the
 same seed data. Each Go file names the Rust file it ports.
+
+Laravel added its own `laravel-go` app to the official repo on 3 December 2026
+(commit `820bd6c`), while these runs were going. The handlers, models and queries
+match this port. It differs in three ways: `DB_MAX_CONNECTIONS=40` (this port
+uses 20, like Rust), a build with `CGO_ENABLED=0 -trimpath -ldflags="-s -w"`
+(this port uses the plain `go build` from Laravel Go's deployment guide), and the
+`mysqlpatch` below, which only this port has.
 
 | What | Here | Why |
 |---|---|---|
